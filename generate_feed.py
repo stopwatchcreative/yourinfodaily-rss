@@ -125,6 +125,15 @@ def clean_content(node, base_url: str) -> str:
             frame.replace_with(para)
         else:
             frame.decompose()
+    # Readers build previews from the opening text, so move the affiliate
+    # disclaimer to the end of the article (kept in full, just not first).
+    for para in node.find_all("p"):
+        if para.get_text(" ", strip=True).startswith("Disclosure:"):
+            spacer = para.find_next_sibling("p")
+            if spacer is not None and not spacer.get_text(strip=True) and not spacer.find(["img", "iframe"]):
+                spacer.decompose()
+            node.append(para.extract())
+            break
     for a in node.find_all("a", href=True):
         a["href"] = urljoin(base_url, a["href"])
     for img in node.find_all("img"):
