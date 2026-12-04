@@ -39,16 +39,17 @@ jobs:
 
       - name: Commit updated feed
         run: |
-          if [[ -z "$(git status --porcelain feed.xml)" ]]; then
-            echo "No changes to feed.xml"
+          FILES="feed.xml music.xml business.xml meta-cache.json"
+          if [[ -z "$(git status --porcelain $FILES)" ]]; then
+            echo "No changes to the feeds"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml
-          git commit -m "Update RSS feed ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+          git add $FILES
+          git commit -m "Update RSS feeds ($(date -u '+%Y-%m-%d %H:%M UTC'))"
           for attempt in 1 2 3; do
-            if git pull --rebase origin main && git push; then
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
               exit 0
             fi
             echo "Push attempt $attempt failed; retrying in 15s..."
