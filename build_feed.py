@@ -25,7 +25,7 @@ from bs4 import BeautifulSoup
 
 # ----------------------------------------------------------------- settings
 SITE = "https://www.yourinfodaily.com"
-LISTING_PAGES = [f"{SITE}/blog", f"{SITE}/music", f"{SITE}/news"]
+LISTING_PAGES = [f"{SITE}/blog", f"{SITE}/p/t/business", f"{SITE}/music", f"{SITE}/news"]
 FEED_TITLE = "YourInfoDaily"
 FEED_DESCRIPTION = "Business, music and culture news from YourInfoDaily."
 FEED_URL = os.environ.get("FEED_URL", "")   # public URL of this XML file, once hosted
