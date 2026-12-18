@@ -5,8 +5,33 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:52:52 -0500</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:10:06 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>RealSenseID Launches as Independent Company With Up to $19 Million for Facial Authentication</title>
+<link>https://www.yourinfodaily.com/p/realsenseid-launches-19m-facial-authentication-dormakaba</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/realsenseid-launches-19m-facial-authentication-dormakaba</guid>
+<pubDate>Fri, 18 Dec 2026 04:10:06 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Cupertino-based RealSenseID spun out of RealSense with up to $19M led by dormakaba to scale on-device facial authentication and biometric access products.</description>
+<content:encoded><![CDATA[<p><strong>Access and security giant dormakaba leads the funding for the Cupertino spinout from RealSense.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/allen-ganz.webp"/></figure>
+<p>RealSenseID, a Cupertino, California company developing facial authentication and biometric access technology, has launched as an independent business following its spinoff from RealSense Inc., with up to $19 million in funding.</p>
+<p>Dormakaba Holding AG, a global provider of access and security solutions, led the investment, joined by other strategic investors that were not named. Dormakaba previously made a minority investment in RealSense in November 2025.</p>
+<h3>Background</h3>
+<p>RealSense itself spun out of Intel in July 2025 with a $50 million Series A, and in September 2026 agreed to be acquired by Cognex for about $500 million in cash, according to Dealroom. The facial authentication business is now being separated into its own company.</p>
+<h3>What RealSenseID Builds</h3>
+<p>RealSenseID's products combine on-device facial authentication with an active stereo-depth sensor and a specialized neural network. Because processing happens on the device, facial data doesn't need to be sent to the cloud. Its F500 platform adds object recognition and 2D barcode reading.</p>
+<p>The company reports a false positive rate of one in a million and a 99.77% true positive rate in the National Institute of Standards and Technology's 1:1 verification evaluation. Executive Chairman Nadav Orbach described the product vision as "Access Intelligence."</p>
+<h3>Traction and Plans</h3>
+<p>RealSenseID launches with about 27 employees. According to Dealroom, the company says it has a commercial pipeline approaching $100 million and a tenfold increase in design wins over the past 18 months, though those are company-reported figures rather than closed contracts.</p>
+<p>The funding will support product development, commercial expansion, partnerships, new software capabilities and APIs. The company did not disclose a valuation.</p>
+<h3>Why It Matters</h3>
+<p>Facial authentication is moving beyond phones into doors, turnstiles, payment terminals and workplaces. On-device processing addresses one of the biggest concerns about the technology, the storage of sensitive biometric data in central databases. Having dormakaba, one of the world's largest makers of locks and access systems, as lead investor gives RealSenseID a natural path into commercial buildings and secure facilities as it builds out its business as a standalone company.</p>
+<h3>Source</h3>
+<p>SiliconANGLE — <a href="https://siliconangle.com/2026/12/02/realsenseid-launches-with-19m-to-develop-intelligent-facial-authentication-access-solutions/">"RealSenseID launches with $19M to develop intelligent facial authentication access solutions"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/allen-ganz.webp?w=1080"/>
+</item>
 <item>
 <title>OS Benefits Raises $3.3 Million Seed to Bring Portable Health Coverage to Hospitality Workers</title>
 <link>https://www.yourinfodaily.com/p/os-benefits-raises-3-3m-seed-artemis-fund-hospitality-health-benefits</link>
@@ -215,25 +240,6 @@
 <p>Perplexity competes with Google, OpenAI and others in a crowded race to redefine how people find information online. The enterprise numbers Srinivas shared point to a strategy of winning corporate customers, where contracts are larger and more durable than consumer subscriptions.</p>
 <p>Source: Entrepreneur — <a href="https://india.entrepreneur.com/business-news/perplexity-raises-funding-at-usd-35-bn-valuation">“Perplexity Raises Funding at USD 35 Bn Valuation”</a></p>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/perplex.jpg?w=1080"/>
-</item>
-<item>
-<title>Aurascape Raises $55 Million Series B, Launches Zero Bypass AI Security Platform</title>
-<link>https://www.yourinfodaily.com/p/aurascape-raises-55-million-series-b-launches-zero-bypass-ai-security-platform</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/aurascape-raises-55-million-series-b-launches-zero-bypass-ai-security-platform</guid>
-<pubDate>Thu, 17 Dec 2026 12:01:04 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Santa Clara&#x27;s Aurascape raised a $55 million Series B co-led by Seligman Ventures and Mayfield and launched its Zero Bypass AI Security Platform.</description>
-<content:encoded><![CDATA[<p><strong>Seligman Ventures and Mayfield co-led the round as the Santa Clara company&#x27;s total funding passes $100 million.</strong></p>
-<figure><img alt="Aurascape logo" src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/umesh_and_moinul_01-e1797354703290.webp"/></figure>
-<p><a href="https://aurascape.ai">Aurascape</a>, a Santa Clara, California AI security company, has raised a $55 million Series B and launched a new product it calls the Zero Bypass AI Security Platform. The company announced both on December 15, 2026.</p>
-<p>Seligman Ventures, a new investor, and Mayfield, an existing one, co-led the round. Menlo Ventures, Celesta and CrossPoint Capital also returned. Aurascape says its total funding now exceeds $100 million. Umesh Padval, managing partner at Seligman Ventures, is joining the board.</p>
-<p>The new platform targets a problem that has grown alongside enterprise AI adoption: employees and software agents can reach AI tools through many paths, and security teams struggle to cover them all. Aurascape's approach combines network, endpoint and API controls under a single AI-native policy engine, designed to secure both the AI apps a company uses and the ones it builds. The company says it first applied the zero-bypass approach to its gateway for MCP, the protocol that lets AI agents connect to outside tools.</p>
-<p>“Fortune 500 customers are already running the platform in production,” said co-founder and CEO Moinul Khan.</p>
-<p>Padval described Aurascape as “a category-defining cybersecurity company in the AI era.”</p>
-<p>The money will go toward expanding sales, channel partnerships and customer success teams and entering new markets around the world.</p>
-<p>AI security has become one of the fastest-growing segments in cybersecurity as companies connect large language models and agents to internal data. Aurascape is betting that customers will want one policy layer that covers every route into their AI systems.</p>
-<p>Source: PR Newswire — <a href="https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html">“Aurascape Unveils Industry's First Zero Bypass AI Security Platform and Raises $55 Million Series B, Co-Led by Seligman Ventures and Mayfield”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/umesh_and_moinul_01-e1797354703290.webp?w=1080"/>
 </item>
 <item>
 <title>Rose Cora Perry &amp; The Truth Untold Turn Survival Into ‘Shatterproof’</title>
