@@ -5,8 +5,31 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 04:10:06 -0500</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:49:11 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Ixana Raises $16 Million to Scale Wireless Chips for AI Wearables</title>
+<link>https://www.yourinfodaily.com/p/ixana-raises-16-million-to-scale-wireless-chips-for-ai-wearables</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/ixana-raises-16-million-to-scale-wireless-chips-for-ai-wearables</guid>
+<pubDate>Sat, 19 Dec 2026 20:49:11 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Ixana raised $16 million led by 10x Founders Fund to scale Wi-R chips that connect AI wearables such as smart glasses to smartphones.</description>
+<content:encoded><![CDATA[<p><strong>The Purdue spinout wants smart glasses to stream video to a phone that can handle the heavier computing.</strong></p>
+<figure><img alt="Three people wearing Ixana shirts stand together outdoors." src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/img_8685.webp"/></figure>
+<p>Ixana disclosed $16 million in equity funding on Dec. 1 to scale production of wireless chips for AI wearables. The financing was raised across multiple tranches and brings the Purdue University spinout’s disclosed funding to $19 million, including a $3 million seed round. 10x Founders Fund led the financing, with participation from Samsung Next, Purdue Innovates, Uncorrelated, Konvoy, Ultratech, Scrum Ventures and IAG Capital, according to Inc42.</p>
+<p>Ixana plans to use the money to expand chip production, help device makers integrate its technology and develop its next generation of chips. CEO and co-founder Angik Sarkar told ETEntrepreneur that the company has secured design partnerships with large technology companies. The underlying research came out of Purdue University, where co-founder and CTO Shreyas Sen led work on the technology.</p>
+<h2>Why the phone matters</h2>
+<p>Smart glasses have limited space for batteries, yet streaming video and running AI models both draw power. Ixana’s approach is to let the glasses capture a video feed and send it to a nearby smartphone for processing. Its Wi-R chips use localized electric fields to move data between devices. Ixana says the same approach could link other wearables, including smart rings, watches and earbuds.</p>
+<p>That division of work could give hardware makers more flexibility over what they put inside a pair of glasses. If the wireless link uses little enough power, designers can give the camera more time to run or use a smaller battery. The tradeoff depends on the device and how much processing it sends to the phone.</p>
+<h2>A live test at CES</h2>
+<p>Ixana plans to demonstrate its technology at CES in Las Vegas in January 2027 by streaming live color video from smart glasses to a phone. The company also lists its YR23 chip as in production. That makes the funding a manufacturing and customer integration story as much as a research one. The next milestone to watch is when device makers move from designing around Wi-R to shipping products that use it.</p>
+<h3>Sources</h3>
+<p><a href="https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/ixana-raises-16-mn-funding-to-scale-wireless-chips-for-ai-wearables/136318762">ETEntrepreneur</a></p>
+<p><a href="https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/">Inc42</a></p>
+<p><a href="https://ixana.ai/news-events/ces2027">Ixana’s CES 2027 announcement</a></p>
+<p><a href="https://ixana.ai/products/chips">Ixana’s Wi-R chip portfolio</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/img_8685.webp?w=1080"/>
+</item>
 <item>
 <title>RealSenseID Launches as Independent Company With Up to $19 Million for Facial Authentication</title>
 <link>https://www.yourinfodaily.com/p/realsenseid-launches-19m-facial-authentication-dormakaba</link>
@@ -222,24 +245,6 @@
 <p>Cyber insurance remains a growing but volatile market. Carriers have tightened terms after heavy losses in recent years, which has pushed demand toward underwriters who can assess a company's security posture more precisely. Converge is betting that better data leads to better pricing and faster quotes for brokers and their clients.</p>
 <p>Source: The SaaS News — <a href="https://www.thesaasnews.com/news/converge-raises-25m-series-b/">“Converge Raises $25M Series B”</a></p>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/converge-anthony-dagostino-founder.webp?w=1080"/>
-</item>
-<item>
-<title>Perplexity Valued at $35 Billion in New Funding Backed by Nvidia</title>
-<link>https://www.yourinfodaily.com/p/perplexity-valued-at-35-billion-in-new-funding-backed-by-nvidia</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/perplexity-valued-at-35-billion-in-new-funding-backed-by-nvidia</guid>
-<pubDate>Thu, 17 Dec 2026 12:11:51 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Perplexity raised new funding at a $35 billion valuation with Nvidia&#x27;s backing, up 75% from $20 billion, as enterprise clients reach 48% of revenue.</description>
-<content:encoded><![CDATA[<p><strong>The AI search company says enterprise clients now account for nearly half its revenue.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/perplex.jpg"/></figure>
-<p><a href="https://www.perplexity.ai">Perplexity</a>, the AI search company, has raised new funding at a $35 billion valuation, Entrepreneur reported on December 15, 2026. Nvidia provided substantial backing, though the size of the round and Nvidia's investment were not disclosed.</p>
-<p>The new price is a 75% jump from Perplexity's previous $20 billion valuation, set when it raised $200 million in September 2025.</p>
-<p>The round comes as Perplexity pushes beyond consumer search into enterprise services and task-automation tools. In a LinkedIn post on December 14, CEO Aravind Srinivas said enterprise clients now make up 48% of the company's revenue, including 52 Fortune 100 companies.</p>
-<p>Srinivas also said Perplexity has processed more than one quadrillion tokens so far this year, with 74% of them tied to agent tasks run through its Computer and Teammates products. That mix suggests the company's usage is shifting from people asking questions to software agents carrying out work on their behalf.</p>
-<p>Nvidia's backing adds to its growing list of investments in AI software companies that run on its chips.</p>
-<p>Perplexity competes with Google, OpenAI and others in a crowded race to redefine how people find information online. The enterprise numbers Srinivas shared point to a strategy of winning corporate customers, where contracts are larger and more durable than consumer subscriptions.</p>
-<p>Source: Entrepreneur — <a href="https://india.entrepreneur.com/business-news/perplexity-raises-funding-at-usd-35-bn-valuation">“Perplexity Raises Funding at USD 35 Bn Valuation”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/perplex.jpg?w=1080"/>
 </item>
 <item>
 <title>Rose Cora Perry &amp; The Truth Untold Turn Survival Into ‘Shatterproof’</title>
