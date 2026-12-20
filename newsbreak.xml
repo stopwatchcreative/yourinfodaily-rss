@@ -5,8 +5,134 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 20:49:11 -0500</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:15:10 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Method Security Raises $140 Million Series B at $1.4 Billion Valuation for AI Cyber Defense</title>
+<link>https://www.yourinfodaily.com/p/method-security-raises-140m-series-b-1-4b-valuation-elad-gil-thrive</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/method-security-raises-140m-series-b-1-4b-valuation-elad-gil-thrive</guid>
+<pubDate>Sun, 20 Dec 2026 12:15:10 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>New York&#x27;s Method Security raised a $140M Series B at a $1.4B valuation led by Elad Gil and Thrive Capital to scale AI infrastructure for security operations.</description>
+<content:encoded><![CDATA[<p><strong>Elad Gil and Thrive Capital lead the round for the New York startup founded by a former head of Palantir&#x27;s cybersecurity business.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/methodfad.jpg"/></figure>
+<p>Method Security, a New York startup building AI infrastructure for security operations, has raised a $140 million Series B at a $1.4 billion valuation.</p>
+<p>Elad Gil and Thrive Capital led the round. Andreessen Horowitz and General Catalyst, which led Method's earlier $26 million seed and Series A, were also among the investors, and the new round brings total funding to $166 million.</p>
+<h3>What Method Security Does</h3>
+<p>Founded in 2023, Method started in offensive security, helping organizations think like attackers through red teaming, penetration testing, vulnerability validation and attack surface management. It is now expanding into the defensive side: remediation, patching, adaptive controls, and detection and response.</p>
+<p>Co-founder and CEO Sam Jones spent five years leading Palantir's cybersecurity business and three years leading product management at Stellar Cyber. "Everything that we do works back from the defender's advantage," Jones said.</p>
+<h3>Customers</h3>
+<p>Method serves large enterprises and government agencies, and its stated target is the chief security officers of the Global 2000. The company's platform became available at the FedRAMP High level in October through Palantir's FedStart program, opening the door to sensitive federal work. Method has about 40 employees and did not disclose revenue.</p>
+<h3>How It Will Use the Funding</h3>
+<p>The new capital will expand Method's platform capabilities, including new applications and interface types, a developer platform that lets operators build on Method, and secure AI inference. It will also grow the company's forward-deployed engineering team, which works directly with customers.</p>
+<h3>Why It Matters</h3>
+<p>AI is changing both sides of cybersecurity. Attackers are using it to find and exploit vulnerabilities faster, and defenders are under pressure to respond at machine speed. Companies that can apply frontier AI models to real security operations, rather than simply adding chat interfaces to existing tools, are attracting some of the largest checks in the sector.</p>
+<p>Investors are paying up for teams with deep national security experience, and Method's Palantir-style forward-deployed model, embedding engineers with customers, is well suited to the banks, utilities and defense agencies it targets, where security environments are complex and highly customized.</p>
+<h3>Source</h3>
+<p>BankInfoSecurity — <a href="https://www.bankinfosecurity.com/method-security-gets-140m-for-ai-infrastructure-for-defense-a-33601">"Method Security Gets $140M for AI Infrastructure for Defense"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/methodfad.jpg?w=1080"/>
+</item>
+<item>
+<title>Panthalassa Raises $250 Million at $1.95 Billion Valuation for Wave-Powered Floating AI Data Centers</title>
+<link>https://www.yourinfodaily.com/p/panthalassa-raises-250m-1-95b-valuation-wave-powered-ai-data-centers</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/panthalassa-raises-250m-1-95b-valuation-wave-powered-ai-data-centers</guid>
+<pubDate>Sun, 20 Dec 2026 12:06:56 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Oregon&#x27;s Panthalassa raised $250M at a $1.95B valuation to develop wave-powered floating data centers that run AI inference at sea.</description>
+<content:encoded><![CDATA[<p><strong>The Oregon company&#x27;s ocean nodes generate their own power from waves, cool with seawater and connect by satellite.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/portland-wave-energy-startup-raises-fresh-250m-at-reported-v0-y-zegwncplhmqy-iplefxewc6ceroyf9zr-ergbcg7a.webp"/></figure>
+<p>Panthalassa, an Oregon company building wave-powered floating data centers, has raised $250 million at a $1.95 billion valuation.</p>
+<p>TradedVC reports that the Series B Plus round was led by Resilience Reserve, ARENA Private Wealth, 8090 Industries and Hanwha Asset Management (USA). Data Center Dynamics, citing The Wall Street Journal, reports participation from Gigascale Capital and Lowercarbon Capital. Earlier backers include PayPal co-founder Peter Thiel and Korean internet company Naver.</p>
+<h3>How It Works</h3>
+<p>Panthalassa's nodes are towed out to sea, where wave motion pushes seawater up into a pressurized reservoir that drives a turbine, generating electricity much like a hydroelectric dam. The surrounding ocean provides free cooling for the computer hardware on board, and the nodes connect to the outside world by satellite rather than undersea cables.</p>
+<p>The result is a self-contained data center that brings its own power and cooling, two of the biggest constraints facing AI infrastructure on land.</p>
+<h3>Ocean 3 and What Comes Next</h3>
+<p>The company's latest test vessel, Ocean 3, generates about 30 kilowatts of hydropower and houses GPUs running AI inference workloads. Its planned first commercial product, Ocean 4, is targeted for next year and is designed to generate 200 kilowatts.</p>
+<p>"Fundamentally we're offering a device that's optimized for inference and reinforcement learning," said CEO Garth Sheldon-Coulson.</p>
+<h3>Rapid Fundraising</h3>
+<p>Panthalassa emerged from stealth earlier this year with a $140 million Series B led by Peter Thiel. The new round nearly doubles the valuation from roughly $1 billion at that time.</p>
+<h3>Why It Matters</h3>
+<p>AI's appetite for electricity is straining power grids, and new data centers increasingly face multi-year waits for grid connections. That has pushed investors toward unconventional ideas, from nuclear-powered campuses to data centers in orbit. Panthalassa's ocean approach sidesteps the grid entirely while getting cooling for free.</p>
+<p>The challenges are significant: building hardware that survives open-ocean conditions, servicing it at sea and scaling satellite bandwidth. Moving from a 30 kW test vessel to a 200 kW commercial node will be the next proof point. But with two large rounds closed this year, Panthalassa has the resources to find out whether the ocean can become a meaningful source of AI compute.</p>
+<h3>Source</h3>
+<p>Data Center Dynamics — <a href="https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/">"Panthalassa raises $250m to fund wave-powered floating data centers"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/portland-wave-energy-startup-raises-fresh-250m-at-reported-v0-y-zegwncplhmqy-iplefxewc6ceroyf9zr-ergbcg7a.webp?w=1080"/>
+</item>
+<item>
+<title>Fly Media Raises $10 Million and Moves Headquarters to Miami to Build AI-Native Animated Character IP</title>
+<link>https://www.yourinfodaily.com/p/fly-media-raises-10m-livemode-ai-animated-ip-miami</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/fly-media-raises-10m-livemode-ai-animated-ip-miami</guid>
+<pubDate>Sun, 20 Dec 2026 11:35:33 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>AI-native entertainment studio Fly Media raised $10M led by LiveMode and moved its headquarters from São Paulo to Miami to grow its animated character IP.</description>
+<content:encoded><![CDATA[<p><strong>LiveMode, owner of CazéTV, leads the round for the studio behind social characters with more than 2 billion views.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/orange-collective-raises-56m-fund-i-to-back-yc-founders-building-ai-400x240.webp"/></figure>
+<p>Fly Media, an AI-native entertainment studio, has raised $10 million and is relocating its headquarters and founding team from São Paulo to Miami.</p>
+<p>LiveMode, the owner of Brazilian streaming channel CazéTV, led the round. FJ Labs, Daphni and Alex Zubillaga participated, along with Big Bets, Norte Ventures, MAYA Capital, Alter VC, Valutia, OneVC, Paros Ventures, a16z Scout Fund and Hypersphere Ventures.</p>
+<h3>What Fly Media Does</h3>
+<p>Fly Media creates, grows and owns animated characters built for YouTube, Instagram and TikTok. It uses AI throughout its production process and makes money from those characters through advertising, licensing and its own products.</p>
+<p>The studio was founded in 2025 by the team behind the Neagle YouTube channel and the fintech NG.CASH. Victor "Eagle" Trindade is CEO and co-founder.</p>
+<h3>Early Traction</h3>
+<p>In less than a year since launching in December 2025, Fly Media's characters have drawn more than 2 billion views and more than 5.8 million followers across platforms. One character, Zuka, reached 500,000 followers in 40 days without paid promotion, and another, Ney Ney, has drawn more than 70 million views since launch.</p>
+<p>Trindade believes speed matters in this market, arguing that "in this industry, the first mover wins."</p>
+<h3>How It Will Use the Funding</h3>
+<p>The new capital will fund Fly Media's expansion into the U.S. and grow its portfolio of character IP. Its valuation was not disclosed.</p>
+<h3>Why It Matters</h3>
+<p>Animated characters have long been among the most valuable assets in entertainment, but building them traditionally required large studios, long production cycles and big budgets. AI tools are lowering those costs dramatically, letting small teams produce content at the pace social platforms demand and test characters with audiences quickly.</p>
+<p>Fly Media's move to Miami reflects its ambition to build IP for the U.S. market while drawing on its Latin American roots, and Miami has become a natural bridge between the two. If its characters keep growing, licensing and consumer products could turn social-media popularity into durable revenue, the same playbook traditional studios have used for decades.</p>
+<h3>Source</h3>
+<p>PR Newswire — <a href="https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html">"Fly Media Raises $10 Million to Build the Next Generation of Entertainment IP and Opens Miami Headquarters"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/orange-collective-raises-56m-fund-i-to-back-yc-founders-building-ai-400x240.webp?w=1080"/>
+</item>
+<item>
+<title>Nanos Raises $8.6 Million Seed to Replace Pet Pills With Dissolving NanoMelts</title>
+<link>https://www.yourinfodaily.com/p/nanos-raises-8-6m-seed-align-ventures-pet-medicine-nanomelts</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/nanos-raises-8-6m-seed-align-ventures-pet-medicine-nanomelts</guid>
+<pubDate>Sun, 20 Dec 2026 11:30:20 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Los Angeles pet health company Nanos raised an $8.6M seed round led by Align Ventures to develop ultra-thin oral melts that deliver medicine to pets without pills.</description>
+<content:encoded><![CDATA[<p><strong>Align Ventures leads the round for the Los Angeles pet health company, with Mars Petcare&#x27;s Leap Venture Studio participating.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imnanonsages.jpg"/></figure>
+<p>Nanos, a Los Angeles pet health company, has closed an $8.6 million seed round to change how medicine is given to dogs and cats.</p>
+<p>Align Ventures led the financing. Imaginary Ventures and Leap Venture Studio, a partnership between Mars Petcare and TAW Ventures, also invested.</p>
+<h3>What Nanos Makes</h3>
+<p>Anyone who has tried to give a pet a pill knows the problem: animals spit them out, hide them in their cheeks or refuse treats that conceal them. Liquids, injections and chews each come with their own difficulties.</p>
+<p>Nanos's answer is ultra-thin oral melts made with its proprietary NanoMelt technology, which uses electrospun nanofibers. The melts dissolve in a pet's mouth, offering an alternative to pills and other formats. The company's first product, Fresh Breath Dental NanoMelts, is available now.</p>
+<p>"Medicine has advanced tremendously, but the way we administer it hasn't," said co-founder and CEO Andrew Green, who started the company with co-founder David Rosenblatt.</p>
+<h3>Strategic Backing</h3>
+<p>Leap Venture Studio's participation links Nanos to Mars Petcare, one of the largest pet health and nutrition companies in the world, which owns veterinary hospital chains and major pet food brands. The release did not specify how the funding will be used, and Nanos did not share sales figures or its valuation.</p>
+<h3>Why It Matters</h3>
+<p>The pet care market has grown rapidly as owners increasingly treat pets as family members and spend more on their health. Compliance, getting a pet to actually take its medication on schedule, is a persistent challenge for owners and veterinarians alike, and missed doses can undermine treatment.</p>
+<p>A delivery format that pets accept easily could become a platform for many products, from dental and wellness items to prescription drugs, if Nanos can extend its technology beyond its first launch. Mars's involvement offers a potential path to distribution and partnerships as the company develops its pipeline.</p>
+<h3>Source</h3>
+<p>PR Newswire — <a href="https://www.prnewswire.com/news-releases/nanos-raises-8-6-million-seed-financing-to-reinvent-how-medicine-is-delivered-to-pets-302956343.html">"Nanos Raises $8.6 Million Seed Financing to Reinvent How Medicine Is Delivered to Pets"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imnanonsages.jpg?w=1080"/>
+</item>
+<item>
+<title>Aside Raises $6 Million Seed to Build an AI Browser Where Agents Work in Your Existing Accounts</title>
+<link>https://www.yourinfodaily.com/p/aside-raises-6m-seed-ai-browser-agents</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/aside-raises-6m-seed-ai-browser-agents</guid>
+<pubDate>Sun, 20 Dec 2026 11:25:52 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>San Francisco AI browser startup Aside raised a $6M seed round from Y Combinator, Vercel Ventures and others to let AI agents work inside users&#x27; web accounts.</description>
+<content:encoded><![CDATA[<p><strong>Y Combinator, Vercel Ventures and Vercel CEO Guillermo Rauch back the San Francisco startup founded by three high school friends.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/jun-kim-chanhee-lee-and-sanghun-lee.jpg"/></figure>
+<p>Aside, a San Francisco company building an AI-powered web browser, has raised a $6 million seed round.</p>
+<p>Investors include Y Combinator, Vercel Ventures, Transpose Platform, Pioneer Fund and Bass Ventures, along with angels Guillermo Rauch, the CEO of Vercel, Bryan Kim, Tuomas Artman and Dane Knecht. No lead investor was named.</p>
+<h3>What Aside Builds</h3>
+<p>Aside's browser lets AI agents carry out tasks directly inside a user's existing web environment. Rather than requiring complex integrations with every service, the agents work within the accounts a person is already signed into, so they can act on the same sites the user would use.</p>
+<p>That approach sidesteps one of the biggest obstacles for AI agents: many of the tools people rely on don't offer the APIs agents would need, or require lengthy setup to connect. A browser that already has a user's logged-in sessions can, in principle, reach all of them.</p>
+<h3>Founders and Traction</h3>
+<p>Aside was founded in 2025 by Jun Kim, Chanhee Lee and Sanghun Lee, who have been friends since high school. The product launched in June 2026. The company did not share user numbers, revenue or its valuation.</p>
+<h3>How It Will Use the Funding</h3>
+<p>Aside plans to grow its engineering team in San Francisco and develop and launch a mobile version of its browser.</p>
+<h3>Why It Matters</h3>
+<p>The browser has become a new battleground in AI. Major AI labs and established browser makers have all launched or announced agentic browsers, betting that the place where people already do most of their digital work is the natural home for assistants that can act on their behalf.</p>
+<p>For a small startup, competing in that field requires a sharp product and strong distribution. Backing from Y Combinator and from Vercel, whose developer community is one of the most influential in web software, gives Aside access to an audience of early adopters likely to experiment with agent-driven browsing. The mobile launch will be an important test, since much of everyday browsing now happens on phones.</p>
+<h3>Source</h3>
+<p>The SaaS News — <a href="https://www.thesaasnews.com/news/aside-raises-6m-seed/">"Aside Raises $6M Seed"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/jun-kim-chanhee-lee-and-sanghun-lee.jpg?w=1080"/>
+</item>
 <item>
 <title>Ixana Raises $16 Million to Scale Wireless Chips for AI Wearables</title>
 <link>https://www.yourinfodaily.com/p/ixana-raises-16-million-to-scale-wireless-chips-for-ai-wearables</link>
@@ -29,56 +155,6 @@
 <p><a href="https://ixana.ai/news-events/ces2027">Ixana’s CES 2027 announcement</a></p>
 <p><a href="https://ixana.ai/products/chips">Ixana’s Wi-R chip portfolio</a></p>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/img_8685.webp?w=1080"/>
-</item>
-<item>
-<title>RealSenseID Launches as Independent Company With Up to $19 Million for Facial Authentication</title>
-<link>https://www.yourinfodaily.com/p/realsenseid-launches-19m-facial-authentication-dormakaba</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/realsenseid-launches-19m-facial-authentication-dormakaba</guid>
-<pubDate>Fri, 18 Dec 2026 04:10:06 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Cupertino-based RealSenseID spun out of RealSense with up to $19M led by dormakaba to scale on-device facial authentication and biometric access products.</description>
-<content:encoded><![CDATA[<p><strong>Access and security giant dormakaba leads the funding for the Cupertino spinout from RealSense.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/allen-ganz.webp"/></figure>
-<p>RealSenseID, a Cupertino, California company developing facial authentication and biometric access technology, has launched as an independent business following its spinoff from RealSense Inc., with up to $19 million in funding.</p>
-<p>Dormakaba Holding AG, a global provider of access and security solutions, led the investment, joined by other strategic investors that were not named. Dormakaba previously made a minority investment in RealSense in November 2025.</p>
-<h3>Background</h3>
-<p>RealSense itself spun out of Intel in July 2025 with a $50 million Series A, and in September 2026 agreed to be acquired by Cognex for about $500 million in cash, according to Dealroom. The facial authentication business is now being separated into its own company.</p>
-<h3>What RealSenseID Builds</h3>
-<p>RealSenseID's products combine on-device facial authentication with an active stereo-depth sensor and a specialized neural network. Because processing happens on the device, facial data doesn't need to be sent to the cloud. Its F500 platform adds object recognition and 2D barcode reading.</p>
-<p>The company reports a false positive rate of one in a million and a 99.77% true positive rate in the National Institute of Standards and Technology's 1:1 verification evaluation. Executive Chairman Nadav Orbach described the product vision as "Access Intelligence."</p>
-<h3>Traction and Plans</h3>
-<p>RealSenseID launches with about 27 employees. According to Dealroom, the company says it has a commercial pipeline approaching $100 million and a tenfold increase in design wins over the past 18 months, though those are company-reported figures rather than closed contracts.</p>
-<p>The funding will support product development, commercial expansion, partnerships, new software capabilities and APIs. The company did not disclose a valuation.</p>
-<h3>Why It Matters</h3>
-<p>Facial authentication is moving beyond phones into doors, turnstiles, payment terminals and workplaces. On-device processing addresses one of the biggest concerns about the technology, the storage of sensitive biometric data in central databases. Having dormakaba, one of the world's largest makers of locks and access systems, as lead investor gives RealSenseID a natural path into commercial buildings and secure facilities as it builds out its business as a standalone company.</p>
-<h3>Source</h3>
-<p>SiliconANGLE — <a href="https://siliconangle.com/2026/12/02/realsenseid-launches-with-19m-to-develop-intelligent-facial-authentication-access-solutions/">"RealSenseID launches with $19M to develop intelligent facial authentication access solutions"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/allen-ganz.webp?w=1080"/>
-</item>
-<item>
-<title>OS Benefits Raises $3.3 Million Seed to Bring Portable Health Coverage to Hospitality Workers</title>
-<link>https://www.yourinfodaily.com/p/os-benefits-raises-3-3m-seed-artemis-fund-hospitality-health-benefits</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/os-benefits-raises-3-3m-seed-artemis-fund-hospitality-health-benefits</guid>
-<pubDate>Thu, 17 Dec 2026 13:52:52 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>New Orleans-based OS Benefits raised a $3.3M seed round led by The Artemis Fund to expand portable health insurance and benefits for hospitality workers.</description>
-<content:encoded><![CDATA[<p><strong>The Artemis Fund leads the round for the New Orleans startup, whose plans follow workers from job to job.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/b365529dcc372ea347eab68b1da8e76fce916c33-730x442.avif"/></figure>
-<p>OS Benefits, a New Orleans startup offering health benefits built for hospitality workers, has raised $3.3 million in seed funding led by The Artemis Fund. The company has now raised nearly $6 million in total.</p>
-<p>1834 Ventures, Emmeline Ventures, ResilienceVC, Symphonic Capital, Benson Capital, The Idea Village's Momentum Fund and Boot64 also participated.</p>
-<h3>The Problem</h3>
-<p>About 15 million people work in U.S. hospitality, and 67% of them aren't offered health insurance by their employers, according to figures cited by MedCity News. Bartenders, servers, cooks and hotel staff often work part-time or seasonal jobs, juggle multiple employers or change jobs frequently, making traditional employer-based coverage a poor fit.</p>
-<h3>What OS Benefits Offers</h3>
-<p>OS Benefits runs a membership-based platform that provides ACA-compliant health insurance and wellness benefits tailored to the industry. It has launched individual plans that aren't tied to a single employer, so workers keep their coverage when they move from one restaurant or hotel to another. Plans start at $184 a month, with an average premium of about $411 before employer contributions or subsidies, and coverage begins January 1, 2027.</p>
-<p>Founder and CEO Elizabeth Tilton put it simply: a bartender "shouldn't lose their benefits because they changed jobs."</p>
-<h3>How It Will Use the Funding</h3>
-<p>OS Benefits will expand its partner network nationally, invest in technology, payments and member support, and roll out its individual coverage offering. It did not disclose member counts or its valuation.</p>
-<h3>Why It Matters</h3>
-<p>Hospitality is one of America's largest employers, yet it has some of the lowest rates of employer-sponsored health coverage. High turnover and thin margins make it difficult for restaurants and hotels to offer traditional benefits, which in turn makes recruiting and retaining staff harder.</p>
-<p>Portable benefits, coverage that belongs to the worker rather than the job, have long been discussed as a solution for the growing number of Americans with nontraditional work arrangements. OS Benefits is applying that idea to a specific industry where the need is acute.</p>
-<h3>Source</h3>
-<p>MedCity News — <a href="https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/">"Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/b365529dcc372ea347eab68b1da8e76fce916c33-730x442.avif"/>
 </item>
 <item>
 <title>Starcrawler Escape Into Make-Believe on ‘Pretending Today’</title>
@@ -172,25 +248,6 @@
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/unnamed+67.webp?w=1080"/>
 </item>
 <item>
-<title>Elephas Raises $40 Million to Test Cancer Drugs on Live Tumor Tissue</title>
-<link>https://www.yourinfodaily.com/p/elephas-raises-40-million-to-test-cancer-drugs-on-live-tumor-tissue</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/elephas-raises-40-million-to-test-cancer-drugs-on-live-tumor-tissue</guid>
-<pubDate>Thu, 17 Dec 2026 12:26:19 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Madison, Wisconsin&#x27;s Elephas raised $40 million from ARCH, Northpond and Advantage Capital to advance its functional precision medicine platform for cancer.</description>
-<content:encoded><![CDATA[<p><strong>The Madison, Wisconsin company&#x27;s elive platform measures how a patient&#x27;s own tumor responds to therapy.</strong></p>
-<figure><img alt="Elephas logo" src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/maneesh-arora.jpg"/></figure>
-<p><a href="https://www.elephas.com">Elephas</a>, a Madison, Wisconsin company that tests cancer drugs on living samples of a patient's tumor, has raised $40 million. The company announced the financing on December 15, 2026.</p>
-<p>Existing investors ARCH Venture Partners and Northpond Ventures co-led the round with new investor Advantage Capital.</p>
-<p>Elephas works in what it calls functional precision medicine. Its elive platform starts with a live core needle biopsy and tests how that tumor tissue responds to treatments outside the body, while keeping the tumor's surrounding environment intact. The goal is to predict which therapies will work for a specific patient before they receive them.</p>
-<p>A large share of the new money goes to clinical validation. In 2027 Elephas plans a 100-patient study using elive to predict response to immunotherapy in HR+/HER2- breast cancer. The company estimates that 10% to 15% of those patients could benefit from approved immunotherapies but are not eligible today because no biomarker identifies them.</p>
-<p>The funding will also expand Elephas's data on how tumors respond to RAS inhibitors, support adoption by pharmaceutical partners and fund a new facility in an undercapitalized Wisconsin community.</p>
-<p>“Functional precision medicine is changing how oncology drugs are developed and how cancer patients are treated,” said founder and CEO Maneesh Arora.</p>
-<p>Alongside the raise, Elephas promoted Carolyn Morgan from chief commercial officer to president and hired James Herriott as chief legal officer. Herriott previously served as SVP, general counsel and secretary at Exact Sciences.</p>
-<p>Source: PR Newswire — <a href="https://www.prnewswire.com/news-releases/elephas-raises-40-million-to-advance-functional-precision-medicine-302967927.html">“Elephas Raises $40 Million to Advance Functional Precision Medicine”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/maneesh-arora.jpg?w=1080"/>
-</item>
-<item>
 <title>Leo Sawikin Asks Time to Slow Down in ‘Give Me a Moment’</title>
 <link>https://www.yourinfodaily.com/p/leo-sawikin-asks-time-to-slow-down-in-give-me-a-moment</link>
 <guid isPermaLink="true">https://www.yourinfodaily.com/p/leo-sawikin-asks-time-to-slow-down-in-give-me-a-moment</guid>
@@ -208,43 +265,6 @@
 <p>For people discovering the artist, “Give Me a Moment” is a compelling example of how a songwriter can draw from earlier music without simply trying to reproduce it. The goal is to find a fresh expression of a familiar concern: the desire to hold on to something meaningful before circumstances change. Watch the official music video below and look out for Sawikin's next album in April.</p>
 <iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/QXRWZL0sHOk"></iframe>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imaleo_sawikin_asks_time_to_slow_down_in_give_me_a_momentges.jpg?w=1080"/>
-</item>
-<item>
-<title>Vaxart Lands Up to $100 Million Medigen Deal to Advance Oral Norovirus Vaccine</title>
-<link>https://www.yourinfodaily.com/p/vaxart-lands-up-to-100-million-medigen-deal-to-advance-oral-norovirus-vaccine</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/vaxart-lands-up-to-100-million-medigen-deal-to-advance-oral-norovirus-vaccine</guid>
-<pubDate>Thu, 17 Dec 2026 12:16:13 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Vaxart licensed its oral norovirus vaccine to Medigen Vaccine Biologics in Asia, with $2 million in equity and up to about $100 million in milestones.</description>
-<content:encoded><![CDATA[<p><strong>Taiwan&#x27;s Medigen will fund a Phase 2 trial of the tablet vaccine and buy $2 million of Vaxart stock.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/parachute-ryan-zahrai-founder.webp"/></figure>
-<p><a href="https://www.vaxart.com">Vaxart</a>, the South San Francisco biotech developing vaccines delivered as tablets, has signed an exclusive regional licensing deal with Taiwan's <a href="https://www.medigenvac.com">Medigen Vaccine Biologics</a> to push its oral norovirus vaccine into Phase 2 testing. The companies announced the agreement on December 15, 2026.</p>
-<p>Under the deal, a Medigen subsidiary, MVC Capital Corporation, agreed to buy $2 million of Vaxart common stock, subject to closing conditions. Vaxart is also eligible for up to about $100 million in development, regulatory and sales milestones, plus tiered royalties on net sales in the licensed territory. An upfront payment was not disclosed.</p>
-<p>Medigen gets exclusive rights in Taiwan, South Korea, Hong Kong, Macau and 11 Southeast Asian countries. Vaxart keeps all rights everywhere else and will supply clinical trial materials, technical support and technology transfer.</p>
-<p>Medigen will fund and run a Phase 2 trial of the vaccine candidate in Taiwan, expected to begin in 2027, subject to regulatory approvals.</p>
-<p>“There is a significant unmet medical need for a norovirus vaccine,” said Medigen CEO Leo Lee. Vaxart CEO Steven Lo said the partnership enables the company to advance clinical development of the program.</p>
-<p>Norovirus is the leading cause of the stomach illness often called the stomach flu, and there is no approved vaccine. Vaxart's platform aims to deliver vaccines as pills instead of shots, which could simplify distribution. Beyond norovirus, the company is working on oral vaccines for coronavirus and influenza and a therapeutic vaccine for HPV.</p>
-<p>Medigen, founded in 2012, markets an EV71 vaccine and operates a certified manufacturing facility in Taipei. Vaxart trades on the OTCQX under the ticker VXRT, and Medigen on Taiwan's TPEx under 6547.</p>
-<p>Source: BioSpace — <a href="https://www.biospace.com/press-releases/vaxart-and-medigen-vaccine-biologics-announce-exclusive-regional-licensing-agreement-to-advance-oral-norovirus-vaccine-candidate-into-phase-2-development">“Vaxart and Medigen Vaccine Biologics Announce Exclusive Regional Licensing Agreement to Advance Oral Norovirus Vaccine Candidate into Phase 2 Development”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/parachute-ryan-zahrai-founder.webp?w=1080"/>
-</item>
-<item>
-<title>Cyber Insurance Startup Converge Raises $25 Million Series B</title>
-<link>https://www.yourinfodaily.com/p/cyber-insurance-startup-converge-raises-25-million-series-b</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/cyber-insurance-startup-converge-raises-25-million-series-b</guid>
-<pubDate>Thu, 17 Dec 2026 12:13:38 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>New York cyber insurtech Converge raised a $25 million Series B from QBE Ventures and Forgepoint Capital for AI-driven cyber insurance underwriting.</description>
-<content:encoded><![CDATA[<p><strong>The New York insurtech uses AI to underwrite cyber risk and plans to grow its U.S. broker network.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/converge-anthony-dagostino-founder.webp"/></figure>
-<p><a href="https://convergeins.com">Converge</a>, a New York startup that uses AI to underwrite cyber insurance, has raised a $25 million Series B, The SaaS News reported on December 16, 2026.</p>
-<p>QBE Ventures and Forgepoint Capital invested in the round.</p>
-<p>Converge runs an AI-driven underwriting platform for cyber insurance, a line of coverage that has grown quickly as ransomware, data breaches and business email fraud have become routine risks for companies of every size. Pricing that risk is difficult because threats change fast, and insurers are increasingly looking to data and machine learning to keep up.</p>
-<p>The company plans to use the new capital to expand its machine learning models for risk prediction, improve automated decision-making, add self-service tools for brokers and grow its broker network across the United States.</p>
-<p>The investor mix is telling. QBE Ventures is the venture arm of a global insurer, and Forgepoint Capital focuses on cybersecurity. Together they give Converge a foothold in both of the industries its product sits between.</p>
-<p>Cyber insurance remains a growing but volatile market. Carriers have tightened terms after heavy losses in recent years, which has pushed demand toward underwriters who can assess a company's security posture more precisely. Converge is betting that better data leads to better pricing and faster quotes for brokers and their clients.</p>
-<p>Source: The SaaS News — <a href="https://www.thesaasnews.com/news/converge-raises-25m-series-b/">“Converge Raises $25M Series B”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/converge-anthony-dagostino-founder.webp?w=1080"/>
 </item>
 <item>
 <title>Rose Cora Perry &amp; The Truth Untold Turn Survival Into ‘Shatterproof’</title>
