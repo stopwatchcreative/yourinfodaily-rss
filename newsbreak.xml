@@ -5,8 +5,32 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:15:52 -0500</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:05:38 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Baseten Raises $3 Billion Series G at $30 Billion Valuation as AI Inference Demand Surges</title>
+<link>https://www.yourinfodaily.com/p/baseten-raises-3b-series-g-30b-valuation-ai-inference</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/baseten-raises-3b-series-g-30b-valuation-ai-inference</guid>
+<pubDate>Wed, 23 Dec 2026 04:05:38 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>AI inference company Baseten raised a $3B Series G at a $30B valuation led by Sands Capital and Altimeter Capital as its revenue run rate tripled.</description>
+<content:encoded><![CDATA[<p><strong>Sands Capital and Altimeter Capital lead the round, which closed in two tranches just months after a $1.5 billion raise.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/baseten.png"/></figure>
+<p>Baseten, a San Francisco company that provides infrastructure for running AI models, has raised $3 billion in a Series G at a $30 billion valuation.</p>
+<p>Sands Capital and Altimeter Capital led the round, which came together in two tranches at valuations of $26 billion and $30 billion. Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons and 01A were among the other investors.</p>
+<h3>What Baseten Does</h3>
+<p>Baseten specializes in AI inference, the work of running trained models to answer queries and power applications. Its platform includes an AI gateway, guardrails and sandboxes for AI agents, helping companies manage multiple models in production. A product called Loops lets businesses post-train open-weight models on their own data.</p>
+<p>Its customers include Canva, Cognition, Coinbase, Datadog and HubSpot.</p>
+<h3>Rapid Growth</h3>
+<p>Baseten says its annual revenue run rate has tripled, though it did not disclose a dollar figure. The round follows a $1.5 billion raise in June at valuations of $11 billion and $13 billion, led by Altimeter with Conviction, Spark Capital, Sands and Wellington Management participating. That means Baseten's valuation has more than doubled in roughly six months.</p>
+<h3>Why It Matters</h3>
+<p>Inference has become the fastest-growing part of AI spending. Every chatbot answer, coding agent action and AI-generated image requires inference, and as businesses move AI into production, they need infrastructure that can serve models reliably, quickly and cheaply. Companies that specialize in that layer have become some of the most valuable private firms in the industry.</p>
+<p>Nvidia's participation adds a strategic dimension, aligning Baseten with the dominant supplier of AI chips. The Loops product also points to a broader trend: rather than relying solely on the largest closed models, more companies want to customize open-weight models on their own data and run them efficiently. Baseten is positioning itself to handle both.</p>
+<p>Baseten counts Cognition among its customers. Cognition, the maker of the Devin coding agent, announced its own $3 billion-plus raise the same day.</p>
+<h3>Source</h3>
+<p>TechCrunch — <a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/">"Inference startup Baseten raises $3B at $30B valuation"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/baseten.png?w=1080"/>
+</item>
 <item>
 <title>Pangram Raises $50 Million Series A Led by a16z to Detect AI-Generated Text, Images and Video</title>
 <link>https://www.yourinfodaily.com/p/pangram-raises-50m-series-a-a16z-ai-content-detection</link>
@@ -189,30 +213,6 @@
 <p>The Hype Magazine: https://www.thehypemagazine.com/2026/11/19/jvy-king-imperfect/</p>
 <iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/1lEI2XPTcRs"></iframe>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/682e7fca99a46b001dd46bd0-edited.jpg?w=1080"/>
-</item>
-<item>
-<title>BostonGene Raises $90 Million Series B-2 and Unveils Engine That Simulates Tumor and Immune Response</title>
-<link>https://www.yourinfodaily.com/p/bostongene-raises-90m-series-b-2-biological-simulation-engine</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/bostongene-raises-90m-series-b-2-biological-simulation-engine</guid>
-<pubDate>Tue, 22 Dec 2026 10:58:25 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>BostonGene raised a $90M Series B-2 led by GKCC and launched an AI simulation engine that models how tumors and the immune system respond to therapy.</description>
-<content:encoded><![CDATA[<p><strong>New investor GKCC leads the round for the Waltham, Massachusetts AI company, with all existing investors participating.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/andrew-feinberg-yespress.jpg"/></figure>
-<p>BostonGene, a Waltham, Massachusetts company applying AI to tumor and immune biology, has raised a $90 million Series B-2 and launched a new biological simulation engine.</p>
-<p>GKCC, LLC, a new investor, led the round. All of BostonGene's existing investors participated.</p>
-<h3>The Simulation Engine</h3>
-<p>BostonGene's new engine models how a patient's tumor and immune system change over the course of therapy. It can simulate how they respond to targeted interventions, with the aim of anticipating treatment resistance and toxicity before they show up in the clinic.</p>
-<p>For drug developers, that means a tool to help choose which patient populations to study, which drug combinations to test and which biomarkers to track before committing to larger, more expensive trials. BostonGene says biopharma partners are already using the engine for Phase Ib and cohort expansion studies.</p>
-<h3>How It Will Use the Funding</h3>
-<p>The company plans to use the capital to further develop the simulation engine, accelerate adoption of its AI platform across its biopharma partnerships, and expand its scientific, engineering and laboratory capabilities. BostonGene did not disclose its valuation, executives or customer figures in the announcement.</p>
-<h3>Why It Matters</h3>
-<p>Most cancer drugs that enter clinical trials never reach patients, and late-stage failures are enormously expensive. A major reason is that tumors and the immune system interact in complex, patient-specific ways that are hard to predict from early data. Drugs that look promising in small studies often stop working as tumors adapt, or cause side effects that only emerge in larger groups.</p>
-<p>Tools that can simulate those dynamics could help drugmakers design smarter trials, enroll the patients most likely to benefit and spot problems earlier. That is why AI-driven biology platforms have become a major area of investment for pharmaceutical companies looking to raise their odds of success.</p>
-<p>BostonGene's decision to pair the funding announcement with a product launch signals that it intends to turn its platform into a commercial engine for its biopharma partners. Full participation from existing investors is also a vote of confidence in the company's direction.</p>
-<h3>Source</h3>
-<p>BioSpace (press release) — <a href="https://www.biospace.com/press-releases/bostongene-unveils-biological-simulation-engine-to-anticipate-treatment-resistance-and-toxicity-backed-by-90-million-series-b-2-financing">"BostonGene Unveils Biological Simulation Engine to Anticipate Treatment Resistance and Toxicity, Backed by $90 Million Series B-2 Financing"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/andrew-feinberg-yespress.jpg?w=1080"/>
 </item>
 <item>
 <title>Additup Turns Viral Momentum Into a Music Video With ‘Gangster Bxtch’</title>
