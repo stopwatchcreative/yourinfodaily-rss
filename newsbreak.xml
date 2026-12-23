@@ -5,8 +5,70 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 04:05:38 -0500</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 12:15:18 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Aktoria Robotics Raises $6 Million Seed Led by Accel for Robot Training Data</title>
+<link>https://www.yourinfodaily.com/p/aktoria-robotics-raises-6-million-seed-led-by-accel-for-robot-training-data</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/aktoria-robotics-raises-6-million-seed-led-by-accel-for-robot-training-data</guid>
+<pubDate>Wed, 23 Dec 2026 12:15:18 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>San Francisco&#x27;s Aktoria Robotics raised a $6 million seed round led by Accel to scale teleoperation data collection for humanoid and mobile robots.</description>
+<content:encoded><![CDATA[<p><strong>The Y Combinator-backed San Francisco startup collects real-world teleoperation data for robot foundation models.</strong></p>
+<figure><img alt="Aktoria Robotics" src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imaakroges-1.jpg"/></figure>
+<p><a href="https://www.aktoria.com/">Aktoria Robotics</a>, a San Francisco startup that gathers the real-world data robots need to learn, has raised $6 million in seed funding, FinSMEs reported on December 15, 2026.</p>
+<p>Accel led the round, with participation from Y Combinator and angel investors.</p>
+<p>Aktoria runs a teleoperation data platform for robot foundation models. Human operators remotely control robots through real tasks, and the resulting recordings become training data for the AI models that will eventually let robots act on their own. The company also offers remote operation for robots already deployed in the field.</p>
+<p>The new funding will go toward scaling that data collection. Aktoria plans to capture teleoperation data from mobile manipulators and humanoid robots performing end-to-end tasks inside working facilities, rather than in controlled lab settings.</p>
+<p>The company is led by CEO and co-founder Jaskaran Singh Walia and CTO and co-founder Shreenabh Agrawal.</p>
+<p>Data has become one of the main constraints in robotics. Language models trained on the open internet, but there is no comparable public archive of robots folding, sorting, lifting and assembling. Companies building general-purpose robot brains need large volumes of high-quality physical demonstrations, and startups like Aktoria are positioning themselves as suppliers of that raw material.</p>
+<p>Backing from Accel and Y Combinator puts Aktoria among a growing group of young companies betting that the picks-and-shovels side of the robotics boom will be as valuable as the robots themselves.</p>
+<p>Source: FinSMEs — <a href="https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html">“Aktoria Robotics Raises $6M in Seed Funding”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imaakroges-1.jpg?w=1080"/>
+</item>
+<item>
+<title>Pragma Raises $1.75 Million Seed to Help Companies Make Better Decisions With AI</title>
+<link>https://www.yourinfodaily.com/p/pragma-raises-1-75-million-seed-decision-intelligence-brazil</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/pragma-raises-1-75-million-seed-decision-intelligence-brazil</guid>
+<pubDate>Wed, 23 Dec 2026 11:52:23 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Brazil&#x27;s Pragma raised a $1.75M seed round led by Caravela Capital for AI that measures the financial impact of business decisions.</description>
+<content:encoded><![CDATA[<p><strong>The Brazilian startup has five paying clients after four months in business.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pragma-team-1-768x548.jpg"/></figure>
+<p>Pragma, a Brazilian startup that uses AI to show companies what a decision is likely to cost or earn them, has raised $1.75 million in seed funding.</p>
+<p>Caravela Capital led the round, with BluStone Capital, Magma Partners and angel investors participating, LatamList reported on December 18. The valuation was not disclosed.</p>
+<p>Arthur Lawrence and Vinicius Galera founded the company, which works in a field known as decision intelligence. The term covers the use of data and models to improve how a business makes choices, then to measure what those choices actually did to the bottom line.</p>
+<p>Its platform, Signal, combines AI with statistical models. It concentrates on two areas where small decisions add up quickly, supply chain management and revenue growth. A distributor deciding how much stock to hold, or a consumer brand weighing a discount, can use it to compare the financial effect of different options before committing.</p>
+<p>Pragma is targeting consumer goods, pharmaceuticals, retail and distribution. Those industries have something in common. They make thousands of repetitive decisions about price, inventory and promotion, often with thin margins, and a slight improvement repeated across all of them can be worth a lot of money.</p>
+<p>The company says it has seen that potential in the data. It has analyzed information from 16 businesses and found opportunities to raise EBITDA margins by two to six percentage points. That measure looks at operating profit before items such as interest and taxes. For a company earning a 10% margin, a gain at the top of that range would be transformative.</p>
+<p>An opportunity on paper is not the same as a result, of course. Pragma has been operating for only four months, and the figures describe what it believes clients could achieve. How much of that shows up in their accounts will be the true test.</p>
+<p>Five clients are already paying for it. According to Descubre VC, the company has a team of seven.</p>
+<p>The money will be used to expand in Brazil, the United States and the United Kingdom, to hire and to promote decision intelligence as a category. Three countries is an ambitious plan for a business so young. It suggests the founders believe the problem looks much the same wherever a company moves goods and sets prices.</p>
+<p>The investment also reflects a shift in how businesses think about AI. The first wave of tools promised to complete tasks faster by drafting emails, summarizing meetings or answering customers. Pragma is making a different argument, that the greater value lies in choosing the right thing to do in the first place.</p>
+<p>That can be harder to sell, because the benefit is less visible than an hour saved. It is easier to defend, though, if the software can point to a decision and put a number beside it. Pragma now has the funding to collect more of those numbers.</p>
+<p>Source: LatamList — <a href="https://latamlist.com/pragma-raises-1-75m-in-seed-round/">“Pragma raises $1.75M in seed round”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pragma-team-1-768x548.jpg?w=1080"/>
+</item>
+<item>
+<title>Meet Anolah, the Emerging London Artist You Should Be Listening to Right Now</title>
+<link>https://www.yourinfodaily.com/p/meet-anolah-the-emerging-london-artist-you-should-be-listening-to-right-now</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/meet-anolah-the-emerging-london-artist-you-should-be-listening-to-right-now</guid>
+<pubDate>Wed, 23 Dec 2026 11:47:07 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>London singer Anolah follows “Slack Line” with Hak Baker by releasing “DOGZZZ” on Black Butter Records, produced by Dom Valentino.</description>
+<content:encoded><![CDATA[<p><strong>After a jungle-charged single with Hak Baker, the London singer moves to Black Butter Records with “DOGZZZ.”</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/screenshot_2026-12-23_at_11.44.09_am.png"/></figure>
+<p><a href="https://www.instagram.com/anolah.mp3/">Anolah</a> put out one of the more restless songs to come from London last year, then took twelve months to answer it. The answer is “DOGZZZ,” and it sounds like a singer who has figured out how much space her voice can fill when the drums calm down.</p>
+<p>The new single arrived in late November on Black Butter Records, the London label named in the credits of its <a href="https://www.youtube.com/watch?v=JZzHzmjP4OY">official visualizer</a>. Anolah directed the clip herself, with Daisy Deane as creative director. It opens with a bounce that nods to the West Coast before her vocal slides in, a contrast that also caught the ear of <a href="https://completemusicupdate.com/cmu-selects-week-86-2026/">CMU</a>, which picked the track as one of its standout releases that week and heard sound system culture in the low end.</p>
+<p>There is a good reason the groove feels so sure of itself. <a href="https://www.shazam.com/song/6831012074/dogzzz">Shazam credits</a> Dom Valentino as producer, co-writer and the player behind the keyboards, drums, bass and guitar. Valentino got his start in Brockley, South London, and was still a student when his production landed on Skepta's Mercury Prize winner Konnichiwa, according to <a href="https://www.dazeddigital.com/music/article/66881/1/producer-dom-valentino-uk-secret-weapon-skepta-popcaan-greentea-peng-magazine">Dazed</a>.</p>
+<p>To hear how far she's come, go back to “Slack Line.” That 2025 single features London singer and poet Hak Baker and runs under three minutes, with soul, punk and jungle all fighting for the same room. Dan Carey produced it and released it through his label, Speedy Wunderground, as part of its 7-inch series, with a dub remix called “Dub Line” on the record. Anolah launched it with a December show at The Windmill in Brixton, according to <a href="https://www.prescriptionmusicpruk.com/press-releases/anolah-shares-new-single-slack-line-ft-hak-baker">Prescription Music PR</a>.</p>
+<p>The song is about people who decide who you are before they ask. She was blunt about it in <a href="https://www.thelineofbestfit.com/news/anolah-joins-forces-with-hak-baker-on-new-release-slack-line">The Line of Best Fit</a>: “let me do me, and you can do you.” The <a href="https://www.youtube.com/watch?v=oIijZiU7p5w">“Slack Line” video</a>, directed by Tim Raben with creative direction from Anolah, keeps the same attitude. Two of the cast members are credited as rats.</p>
+<p>That mix of humor and nerve didn't come out of nowhere. Her press materials describe a childhood of moving between cities, sound systems and performing, and you can hear those rooms in the music. She can also strip it all away. Her covers of <a href="https://www.youtube.com/watch?v=aOuFez3qObo">Amy Winehouse</a> and <a href="https://www.youtube.com/watch?v=eayyi5npjNQ">Etta James</a> for CRTV's Unwind &amp; Grind series put the attention on her voice.</p>
+<p>Her Instagram following stood at 65,500 on December 23, well ahead of her YouTube view counts, so plenty of people are already watching. Two singles, two producers with serious track records and two very different moods. Start with “DOGZZZ,” then play “Slack Line” loud, and follow her at @anolah.mp3 to catch what comes next.</p>
+<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/JZzHzmjP4OY"></iframe>
+<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/oIijZiU7p5w"></iframe>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/screenshot_2026-12-23_at_11.44.09_am.png?w=1080"/>
+</item>
 <item>
 <title>Baseten Raises $3 Billion Series G at $30 Billion Valuation as AI Inference Demand Surges</title>
 <link>https://www.yourinfodaily.com/p/baseten-raises-3b-series-g-30b-valuation-ai-inference</link>
@@ -145,51 +207,6 @@
 <p>For gaiia, the next stage of growth will depend not only on product innovation but also on its ability to help operators transition without disrupting those essential services. The company says it typically gets customers live in four to six months and does not charge migration fees.</p>
 <p>The larger Series B also offers a lesson for founders building vertical software: industry experience can reveal problems that general-purpose tools overlook. When those problems affect the daily operations of customers, solving them well can create a durable foundation for growth. With the additional financing, gaiia is betting it can bring that approach to more communications providers.</p>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/marc-campagna-gaiia-co-founder-ceo.avif"/>
-</item>
-<item>
-<title>Parachute Raises $4.65 Million Seed to Build AI Workflows for Law Firms</title>
-<link>https://www.yourinfodaily.com/p/parachute-raises-4-65-million-seed-to-build-ai-workflows-for-law-firms</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/parachute-raises-4-65-million-seed-to-build-ai-workflows-for-law-firms</guid>
-<pubDate>Tue, 22 Dec 2026 11:41:26 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Sydney legal tech startup Parachute raised a $4.65 million seed round led by Tidal Ventures for its AI-powered workflow platform for law firms.</description>
-<content:encoded><![CDATA[<p><strong>The Sydney legal tech startup was co-founded by the former head of legal at unicorn Eucalyptus.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/8d2191aa-07ba-4b3f-af61-7e9c2f79b298.png"/></figure>
-<p><a href="https://goparachute.ai">Parachute</a>, a Sydney startup building AI tools for law firms, has raised $4.65 million in seed funding, The SaaS News reported on December 16, 2026.</p>
-<p>Tidal Ventures, an early-stage venture firm, led the round. Rampersand, Investible, Galileo Ventures and Co Ventures also invested.</p>
-<p>Parachute makes an AI-powered workflow platform designed to streamline how law firms run day to day. Legal work is full of repetitive, document-heavy processes, and the company is one of many trying to automate that load so lawyers can spend more time on higher-value work.</p>
-<p>Co-founder Ryan Zahrai brings an inside view of the problem. He was previously head of legal at Eucalyptus, the Australian health company that reached unicorn status.</p>
-<p>The company says the new funding will go toward further developing and scaling its platform for the legal industry.</p>
-<p>Legal technology has become one of the busiest corners of applied AI. Large language models are well suited to drafting, reviewing and summarizing documents, and firms of every size are under pressure from clients to deliver faster and cheaper. Startups that can fit into existing firm workflows, rather than forcing lawyers to change how they work, are drawing steady investor interest.</p>
-<p>With a lead from Tidal and a founder who has run legal at a high-growth company, Parachute enters a crowded market with a practitioner's angle.</p>
-<p>Source: The SaaS News — <a href="https://www.thesaasnews.com/news/parachute-raises-4-65m-seed/">“Parachute Raises $4.65M Seed”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/8d2191aa-07ba-4b3f-af61-7e9c2f79b298.png?w=1080"/>
-</item>
-<item>
-<title>Cognition Raises Over $3 Billion at $78 Billion Valuation as Devin Revenue Run Rate Tops $1.4 Billion</title>
-<link>https://www.yourinfodaily.com/p/cognition-raises-3b-78b-valuation-devin-ai-coding</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/cognition-raises-3b-78b-valuation-devin-ai-coding</guid>
-<pubDate>Tue, 22 Dec 2026 11:13:38 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>San Francisco&#x27;s Cognition, maker of the Devin AI coding agent, raised more than $3B at a $78B valuation as its annualized revenue run rate passed $1.4B.</description>
-<content:encoded><![CDATA[<p><strong>Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir back the San Francisco AI coding company&#x27;s third round of 2026.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/scottwi.jpg"/></figure>
-<p>Cognition, the San Francisco company behind the AI coding agent Devin, has raised more than $3 billion at a $78 billion valuation, roughly tripling its worth since May.</p>
-<p>Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir backed the round. It is Cognition's third raise of 2026.</p>
-<h3>A Year of Rapid Rounds</h3>
-<p>Cognition's valuation has climbed at a remarkable pace. According to GCN, the company was valued at $4 billion in March 2025 and $10 billion in September 2025, after its acquisition of AI coding company Windsurf. In 2026, it raised $1 billion at a $26 billion valuation in May, $2 billion at $48 billion in September, and now more than $3 billion at $78 billion.</p>
-<h3>Revenue Growth</h3>
-<p>The company says its annualized revenue run rate has passed $1.4 billion, up from nearly $900 million in September. Daily merged pull requests from Devin, a measure of how much code the agent ships into customer codebases, rose 95% between September and December.</p>
-<p>About 20% of Devin sessions now involve security work, a sign that customers are using the agent for more than writing new features.</p>
-<h3>How It Will Use the Funding</h3>
-<p>Cognition plans to expand Devin Bots, grow its software security capabilities and hire developers focused on Devin's cybersecurity work.</p>
-<h3>Why It Matters</h3>
-<p>AI coding has become the most commercially successful application of generative AI so far, and the competition is fierce. AI labs, developer tool companies and well-funded startups are all racing to build agents that can take on larger pieces of software engineering work on their own.</p>
-<p>Cognition's revenue growth suggests enterprises are moving from experimenting with coding agents to relying on them for production work. The shift toward security is notable: as AI writes more code, companies need ways to find and fix vulnerabilities at the same speed, and Cognition is positioning Devin to do both.</p>
-<p>The round landed the same day that Baseten, an AI inference company that counts Cognition as a customer, announced its own $3 billion raise, underscoring how much capital continues to flow to the leaders in AI infrastructure and applications.</p>
-<h3>Source</h3>
-<p>GCN — <a href="https://gcn.com/cognition-raises-3-billion-valuation/23796/">"Cognition raises over $3 billion, triples valuation to $78 billion"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/scottwi.jpg?w=1080"/>
 </item>
 <item>
 <title>Jvy King Turns Vulnerability Into a Shared Story on ‘Imperfect’</title>
@@ -349,23 +366,6 @@
 <p>For listeners drawn to independent songwriting and the communities that support it, Star Moles' latest chapter offers a chance to revisit an album that was already circulating before its physical release. The combination of a vinyl edition, a new label relationship and upcoming performances makes this a fitting moment to explore Moales' work.</p>
 <iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/0E8_CvN1BgE"></iframe>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imastadges.jpg?w=1080"/>
-</item>
-<item>
-<title>Baby Osamaa Keeps Her Momentum Rolling With ON THA RUN 2</title>
-<link>https://www.yourinfodaily.com/p/baby-osamaa-keeps-her-momentum-rolling-with-on-tha-run-2</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/baby-osamaa-keeps-her-momentum-rolling-with-on-tha-run-2</guid>
-<pubDate>Mon, 21 Dec 2026 11:45:11 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Baby Osamaa releases ON THA RUN 2, following her October mixtape and a breakout year for the Bronx rapper.</description>
-<content:encoded><![CDATA[<p><strong>The Bronx rapper follows her October mixtape with a 12-track sequel and a new wave of official visualizers.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/baby-osama-gen-f-sexc-summer_w5kzs0.webp"/></figure>
-<p>Baby Osamaa is finishing 2026 with a second installment in her ON THA RUN series. The Bronx rapper released ON THA RUN 2 on December 11, less than two months after the first mixtape arrived, extending a prolific year that has seen her go from touring alongside other rising artists to receiving new attention for her solo material.</p>
-<p><a href="https://music.apple.com/us/album/on-tha-run-2/6845736289">Apple Music</a> lists the sequel as a 12-track collection, running 21 minutes and released through Tank Girl Records. Its predecessor was a six-song project released October 28. The quick succession of the two records offers a portrait of an artist who continues to develop her ideas between releases rather than waiting for a long album cycle.</p>
-<p>A December review in <a href="https://www.thefader.com/2026/12/11/baby-osamaa-on-tha-run-2">The FADER</a> noted that Osamaa opened for skaiwater earlier this year before releasing a series of independent tracks on SoundCloud over the summer. The outlet also highlighted the way her spontaneous Instagram broadcasts have helped bring her personality to wider audiences. Those pieces of her online presence sit alongside a catalog that frequently changes its approach to rhythm and melody.</p>
-<p><a href="https://www.thefader.com/2024/10/07/baby-osama-gen-f-sexc-summer">That flexibility has roots in her early musical experiences. In a 2024</a> interview, she recalled freestyling with other students and eventually finding local open mics where she could sharpen her performance. Her early influences included the rap records played by her father and the soul music she heard through her grandfather. Her first uploads appeared in 2021, and her project Tank Girl followed in 2023.</p>
-<p>The latest mixtape reflects that willingness to try different sounds. Its tracklist includes “Trippin,” “Down Low” and “MS.Orisha,” while the music ranges from melodic passages to more percussive arrangements. Her <a href="https://www.youtube.com/channel/UCmhVz6DrS2ssLCEFOKTA_Fw">official YouTube channel</a> features a dedicated playlist of visualizers for the new project, giving listeners another way to follow its songs.</p>
-<p>For audiences discovering Baby Osamaa through her current releases, the sequel is an accessible introduction to a rapper who has spent several years building an individual sound across streaming platforms, live shows and social media. Rather than being an isolated December release, ON THA RUN 2 draws together those strands as she prepares to enter a new year.</p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/baby-osama-gen-f-sexc-summer_w5kzs0.webp?w=1080"/>
 </item>
 <item>
 <title>Alaska Atmos Points Sale: Buy Now or Wait?</title>
