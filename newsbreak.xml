@@ -5,8 +5,58 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:05:26 -0500</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:15:52 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Pangram Raises $50 Million Series A Led by a16z to Detect AI-Generated Text, Images and Video</title>
+<link>https://www.yourinfodaily.com/p/pangram-raises-50m-series-a-a16z-ai-content-detection</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/pangram-raises-50m-series-a-a16z-ai-content-detection</guid>
+<pubDate>Tue, 22 Dec 2026 17:15:52 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>AI detection company Pangram raised a $50M Series A led by Andreessen Horowitz to train more advanced models that identify AI-generated text, images and video.</description>
+<content:encoded><![CDATA[<p><strong>The New York startup, formerly known as Checkfor.ai, will speed up research on more advanced detection models.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pangram_founders_e66c7f8834.webp"/></figure>
+<p>Pangram, a startup that builds software to detect AI-generated content, has raised a $50 million Series A led by Andreessen Horowitz.</p>
+<p>FirstMark, Menlo Ventures, Haystack and ScOp Venture Capital also participated.</p>
+<h3>What Pangram Does</h3>
+<p>Pangram's tools identify whether text, images and videos were created by AI. Its text checker can detect writing produced by major chatbots including ChatGPT, Claude and Gemini. The company says independent researchers ranked its detector the most accurate available, though the announcement did not name the researchers.</p>
+<p>Founded in New York in 2023 by Max Spero and Bradley Emi, the company was previously known as Checkfor.ai. "We built Pangram because we believe in the inherent value of human creativity," Spero said.</p>
+<h3>How It Will Use the Funding</h3>
+<p>Pangram plans to accelerate its research timeline, training more advanced detection models to keep pace with rapidly improving AI generators. The company did not disclose its valuation or customer figures.</p>
+<h3>Why It Matters</h3>
+<p>As AI-generated content floods the internet, schools, publishers, employers and platforms are all struggling to tell human work from machine output. Teachers want to know whether essays were written by students, newsrooms need to verify what they publish, and hiring managers face a wave of AI-written applications. Synthetic images and video add risks around fraud and misinformation.</p>
+<p>Detection is a difficult technical problem, and it is a moving target: each new generation of AI models produces content that is harder to distinguish from human work. Earlier detection tools were criticized for false positives that wrongly flagged human writing. A large Series A gives Pangram the resources to invest in the research needed to stay ahead, and expanding from text into images and video broadens its potential market.</p>
+<p>Andreessen Horowitz's lead is notable given the firm's heavy investment in AI generation companies. Backing a detection startup reflects a view that verification will become essential infrastructure as generated content becomes more common.</p>
+<h3>Source</h3>
+<p>Silicon Republic — <a href="https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z">"AI detection start-up Pangram raises $50m in round led by A16z"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pangram_founders_e66c7f8834.webp?w=1080"/>
+</item>
+<item>
+<title>Resolvd Raises $7 Million Seed Led by Flare Capital to Give Hospital Supply Chains an AI Workforce</title>
+<link>https://www.yourinfodaily.com/p/resolvd-raises-7m-seed-flare-capital-hospital-supply-chain-ai</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/resolvd-raises-7m-seed-flare-capital-hospital-supply-chain-ai</guid>
+<pubDate>Tue, 22 Dec 2026 16:55:11 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>New York&#x27;s Resolvd raised a $7M seed round led by Flare Capital Partners to deploy AI workers that recover lost savings in US hospital supply chains.</description>
+<content:encoded><![CDATA[<p><strong>23andMe founder Anne Wojcicki joins Morningside Ventures and Rock Health Capital in backing the New York startup.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/1796368244833.jpg"/></figure>
+<p>Resolvd, a New York startup that deploys AI workers inside hospital supply chains, has raised a $7 million seed round led by Flare Capital Partners.</p>
+<p>Morningside Ventures, Rock Health Capital and 23andMe founder Anne Wojcicki also invested. Earlier backers include Datadog CEO Olivier Pomel and Hugging Face CEO Clément Delangue. The round is a step up from the $1.6 million pre-seed Resolvd raised in 2025.</p>
+<h3>What Resolvd Does</h3>
+<p>Hospitals lose money in their supply chains in ways that are easy to miss: facilities paying outdated prices after a new contract is signed, suppliers underpaying rebates, or sourcing problems that drive up spending. Finding and fixing those issues usually requires staff to dig through data spread across financial, clinical and operational systems.</p>
+<p>Resolvd's AI workers do that digging. They find cost-saving opportunities, pursue them through to resolution and measure the results, working across a hospital's existing systems rather than requiring new software.</p>
+<p>Founder and CEO Ananth Manivannan argues hospitals need action, not more analytics. "Hospitals don't need another dashboard or report showing them where money is being lost," he said.</p>
+<h3>Results So Far</h3>
+<p>Emory Healthcare is among the health systems working with Resolvd. The company cited examples from other partners, including a sourcing issue that created $600,000 in excess spending, ten facilities receiving newly negotiated contract pricing while two kept paying old rates, and eight suppliers underpaying $1.2 million in rebates.</p>
+<h3>How It Will Use the Funding</h3>
+<p>Resolvd will invest in product development and engineering and expand across U.S. health systems. Its valuation was not disclosed.</p>
+<h3>Why It Matters</h3>
+<p>U.S. hospitals spent more than $420 billion on supplies and drugs in 2025, according to the American Hospital Association, and supply expenses rose 9.9% year over year. With margins under pressure, recovering even a fraction of a percent of that spending can make a meaningful difference to a health system's bottom line.</p>
+<p>Healthcare is increasingly embracing AI for back-office work, where the risks are lower than in clinical care and the financial returns are easy to measure. Flare Capital, a healthcare-focused investor, is betting that supply chain finance is one of the clearest places for AI agents to prove their value.</p>
+<h3>Source</h3>
+<p>Business Wire via Morningstar — <a href="https://www.morningstar.com/news/business-wire/20261203116117/resolvd-raises-7m-to-give-hospital-supply-chains-an-ai-workforce">"Resolvd Raises $7M to Give Hospital Supply Chains an AI Workforce"</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/1796368244833.jpg?w=1080"/>
+</item>
 <item>
 <title>Lebanon Hanover Turns Melancholy Into a Visual Statement With ‘Still Sad’</title>
 <link>https://www.yourinfodaily.com/p/lebanon-hanover-turns-melancholy-into-a-visual-statement-with-still-sad</link>
@@ -282,31 +332,6 @@
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/sob-x-rbe-press-photo-2018-cr-shemp-billboard-1548.webp?w=1080"/>
 </item>
 <item>
-<title>Cymbiotika Closes $50 Million Series A as Supplement Brand Nears $200 Million in Annual Sales</title>
-<link>https://www.yourinfodaily.com/p/cymbiotika-closes-50m-series-a-liposomal-supplements</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/cymbiotika-closes-50m-series-a-liposomal-supplements</guid>
-<pubDate>Mon, 21 Dec 2026 12:45:24 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>San Diego supplement brand Cymbiotika closed a $50M Series A led by Cambridge Companies SPG as annual sales near $200M, to expand retail and launch new categories.</description>
-<content:encoded><![CDATA[<p><strong>Cambridge Companies SPG leads the round for the San Diego wellness company, backed by celebrities including The Weeknd and Kendall Jenner.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imagcnces.jpg"/></figure>
-<p>Cymbiotika, a San Diego-based maker of liquid dietary supplements, has closed a $50 million Series A led by Cambridge Companies SPG. The company has now raised about $75 million in total.</p>
-<p>New shareholders include Jamie Salter of the Salter Family Office and Sami Spalter of FORM. Existing backers include Camino Partners, led by KIND founder Daniel Lubetzky, along with a long list of celebrity investors: Guy Oseary, The Weeknd, Kendall Jenner, Hailey Bieber, David Grutman, Alix Earle, J Balvin, Peso Pluma, Daymond John, Michael Ratner, Andre Agassi and Steffi Graf.</p>
-<h3>What Cymbiotika Sells</h3>
-<p>Launched in 2019, Cymbiotika makes liposomal, liquid-based supplements packaged in single-serve "rip and sip" packets designed to be taken on the go. The company describes its formulations as patent-pending.</p>
-<p>The company was co-founded by Durana Elmi, Shahab Elmi and Chervin Jafarieh. "This investment allows us to build on that momentum," said co-founder and CEO Shahab Elmi.</p>
-<h3>Growth</h3>
-<p>Cymbiotika reports nearly $200 million in annual sales, more than 200 million packets sold and more than 1 million customers. Its products are available at more than 80,000 points of distribution, including Walmart, Target, Ulta Beauty, Whole Foods Market, Sprouts and Sam's Club. It has been named to the Inc. 5000 list of fast-growing private companies for five consecutive years.</p>
-<h3>How It Will Use the Funding</h3>
-<p>Cymbiotika plans to use the capital to drive growth across digital commerce and retail, launch new product categories built on its liposomal technology, enter new verticals such as food service, invest in clinical research and third-party certifications, and expand internationally. The company did not disclose its valuation.</p>
-<h3>Why It Matters</h3>
-<p>The supplement industry is crowded, and consumer brands that started online have often struggled to translate social media buzz into durable retail business. Cymbiotika's scale, approaching $200 million a year in sales with broad big-box distribution, suggests it has crossed that hurdle.</p>
-<p>Its emphasis on clinical research and third-party certifications also reflects growing pressure on supplement brands to back up their claims, as shoppers and retailers become more skeptical of wellness marketing. A Series A this large for a company already generating substantial revenue points to investor confidence that Cymbiotika can become a lasting household name.</p>
-<h3>Source</h3>
-<p>PR Newswire — <a href="https://www.prnewswire.com/news-releases/cymbiotika-closes-50-million-series-a-to-accelerate-growth-expand-distribution-fuel-innovation-and-solidify-trust-302956221.html">"Cymbiotika Closes $50 Million Series A to Accelerate Growth, Expand Distribution, Fuel Innovation, and Solidify Trust"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imagcnces.jpg?w=1080"/>
-</item>
-<item>
 <title>Star Moles Brings Highway to Hell to Vinyl as a New Chapter Begins</title>
 <link>https://www.yourinfodaily.com/p/star-moles-brings-highway-to-hell-to-vinyl-as-a-new-chapter-begins</link>
 <guid isPermaLink="true">https://www.yourinfodaily.com/p/star-moles-brings-highway-to-hell-to-vinyl-as-a-new-chapter-begins</guid>
@@ -324,31 +349,6 @@
 <p>For listeners drawn to independent songwriting and the communities that support it, Star Moles' latest chapter offers a chance to revisit an album that was already circulating before its physical release. The combination of a vinyl edition, a new label relationship and upcoming performances makes this a fitting moment to explore Moales' work.</p>
 <iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/0E8_CvN1BgE"></iframe>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imastadges.jpg?w=1080"/>
-</item>
-<item>
-<title>Blackbird Health Raises $32 Million Series B to Expand Precision Pediatric Mental Health Care</title>
-<link>https://www.yourinfodaily.com/p/blackbird-health-raises-32m-series-b-pediatric-mental-health</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/blackbird-health-raises-32m-series-b-pediatric-mental-health</guid>
-<pubDate>Mon, 21 Dec 2026 12:05:06 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Blackbird Health raised a $32M Series B led by Questa Capital to expand pediatric mental health care across Pennsylvania, Virginia, Maryland and New Jersey.</description>
-<content:encoded><![CDATA[<p><strong>Questa Capital leads the round for the Allentown, Pennsylvania provider, which has supported more than 25,000 patients.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imbpfjgldjages.jpg"/></figure>
-<p>Blackbird Health, an Allentown, Pennsylvania company providing mental health care for young people, has raised a $32 million Series B led by Questa Capital. The round brings its total funding to $55 million.</p>
-<p>New Markets Venture Partners joined as a new investor, alongside existing backers Frist Cressey Ventures, Define Ventures, Frank Williams and others.</p>
-<h3>What Blackbird Health Does</h3>
-<p>Blackbird offers comprehensive mental health care for children, teens, young adults and their families, delivered both in person and virtually. The company describes its approach as precision care, aiming to tailor treatment to each young patient rather than relying on a one-size-fits-all approach.</p>
-<p>CEO Tom Peterson said many families arrive after struggling to find help elsewhere. "Parents often come to us frustrated after trying to get their child help," he said.</p>
-<h3>Reach and Outcomes</h3>
-<p>Blackbird has supported more than 25,000 patients and operates in Pennsylvania, Virginia, Maryland and New Jersey. According to its own outcomes analysis, more than 90% of patients with anxiety or depression see their symptoms improve within two to three months.</p>
-<h3>How It Will Use the Funding</h3>
-<p>The company will expand clinical capacity and services for children and caregivers and continue developing its clinical intelligence platform. It plans further investment in all four of its states in 2027. Blackbird did not disclose its valuation.</p>
-<h3>Why It Matters</h3>
-<p>Youth mental health has become one of the most pressing issues in American health care. Demand for child and adolescent services has grown sharply in recent years, while the supply of pediatric psychiatrists and therapists remains limited, leaving many families on long waitlists.</p>
-<p>Providers that can combine in-person and virtual care, measure outcomes and work with insurers are drawing investor interest as health systems and payers look for ways to expand access. Blackbird's focus on a handful of Mid-Atlantic states suggests a strategy of building depth in each market before expanding further, which can help with clinician recruitment and insurer relationships.</p>
-<h3>Source</h3>
-<p>PR Newswire — <a href="https://www.prnewswire.com/news-releases/blackbird-health-raises-32-million-to-expand-precision-pediatric-mental-health-care-302956392.html">"Blackbird Health Raises $32 Million to Expand Precision Pediatric Mental Health Care"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imbpfjgldjages.jpg?w=1080"/>
 </item>
 <item>
 <title>Baby Osamaa Keeps Her Momentum Rolling With ON THA RUN 2</title>
