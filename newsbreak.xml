@@ -5,8 +5,169 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 21:30:03 -0500</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:45:49 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Kristin Company Raises About $11 Million Led by Rakuten to Modernize Shoemaking With AI</title>
+<link>https://www.yourinfodaily.com/p/kristin-company-raises-11-million-series-b-rakuten-ai-footwear</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/kristin-company-raises-11-million-series-b-rakuten-ai-footwear</guid>
+<pubDate>Thu, 24 Dec 2026 04:45:49 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>South Korea&#x27;s Kristin Company raised KRW 15B, about $11M, in Series B funding led by Rakuten Capital for AI footwear design and production.</description>
+<content:encoded><![CDATA[<p><strong>The South Korean startup wants to capture the skills of retiring factory workers in software.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imagmin-bong_leees-1.jpg"/></figure>
+<p>Kristin Company, a South Korean startup applying AI to the way shoes are designed and made, has raised KRW 15 billion in Series B funding led by Rakuten Capital.</p>
+<p>DealStreetAsia valued the round at $10.4 million, while KrASIA converted the same amount to $11.3 million. Both reported that it was oversubscribed. Eight existing investors returned, including Naver, Korea Development Bank, TKG Ventures and Aju IB Investment. The company's valuation was not disclosed.</p>
+<p>Founded in 2019, Kristin is based in Busan. It runs two services. ShoeCatch uses AI to help create footwear designs. SINPLE connects brands with manufacturers and oversees production, from the first sample to mass manufacturing.</p>
+<p>Making a shoe is more complicated than it looks. Materials have to be cut, shaped, glued and inspected, often by people who have spent decades learning how. Many of those workers are retiring, and fewer young people are taking their places. When they leave, much of what they know goes with them.</p>
+<p>Kristin is trying to preserve that knowledge in software. It is developing technology that links a shoe's design data directly to the manufacturing process, so that commercial robots can take over tasks such as cutting, gluing and inspection. The company does not build the robots itself. Its role is to tell them what to do.</p>
+<p>Nicole Jang, a senior partner at Rakuten Capital, said Kristin's technology can turn “hard-to-replace expertise into production processes” that other factories can repeat.</p>
+<p>Several partners are helping to test the idea. Naver Cloud will apply AI models trained on manufacturing data at factories connected to SINPLE. Footwear manufacturer TKG Taekwang will work on recording the pattern-making skills of experienced workers and trying them in mass production. Kristin is also in talks to begin a pilot at a major footwear factory in 2027.</p>
+<p>Rakuten offers more than money. It will help Kristin enter Japan, including by selling two of its shoe brands, FORrr and EQUA, on the Rakuten Ichiba marketplace. The companies also plan to look for business opportunities with Rakuten Symphony.</p>
+<p>The new funding will support both platforms, the move into Japan and the factory trials.</p>
+<p>The opportunity is large. The report put the global footwear market at about $480 billion, much of it still dependent on manual labor. If automation works, brands could produce smaller batches, move faster and rely less on finding places with a big enough workforce.</p>
+<p>Shoes have resisted automation for a long time, because the materials are flexible and every style is a little different. Kristin's bet is that the missing ingredient was never a better robot. It was the knowledge in the hands of the people the robot is meant to help.</p>
+<p>Source: DealStreetAsia — <a href="https://www.dealstreetasia.com/stories/rakuten-capital-kristin-company-504424">“Rakuten Capital leads $10.4m Series B in South Korea's Kristin Company”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imagmin-bong_leees-1.jpg?w=1080"/>
+</item>
+<item>
+<title>Turnleaf Analytics Raises $5.1 Million to Forecast Inflation With AI</title>
+<link>https://www.yourinfodaily.com/p/turnleaf-analytics-raises-5-1-million-seed-ai-inflation-forecasts</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/turnleaf-analytics-raises-5-1-million-seed-ai-inflation-forecasts</guid>
+<pubDate>Thu, 24 Dec 2026 04:30:38 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>London&#x27;s Turnleaf Analytics raised about $5.1M in seed funding from Fuel Ventures and BrightCap to expand its AI economic forecasts.</description>
+<content:encoded><![CDATA[<p><strong>The London startup&#x27;s predictions cover 36 countries and are available through Goldman Sachs Marquee.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/maxrestfffdefault.jpg"/></figure>
+<p>Turnleaf Analytics, a London company that uses machine learning to predict where inflation is headed, has raised £4 million, or about $5.1 million, in seed funding.</p>
+<p>Fuel Ventures and BrightCap Ventures backed the round along with several angel investors, The Recursive reported on December 18. BrightCap is taking a seat on the board. The company's total funding now stands at around €6 million. It did not disclose a valuation.</p>
+<p>Alexander Denev, the chief executive, and Saeed Amen, the chief technology officer, started Turnleaf in December 2021. Their backgrounds include Deloitte, IHS Markit, Lehman Brothers and Nomura, and together they wrote The Book of Alternative Data, published by Wiley in 2020.</p>
+<p>That book describes the thinking behind the company. Official economic statistics are reliable, but they arrive late and look backward. Other information appears much sooner. Turnleaf combines government data with prices for commodities, groceries, fuel and hotels, then uses its own machine learning models to estimate what comes next.</p>
+<p>It currently forecasts inflation in 36 countries up to 12 months ahead. The company says it has tracked more than 20,000 of its forecasts since May 2022, giving clients a record they can check.</p>
+<p>Discipline about data is a big part of that. A model tested on historical figures can seem brilliant if it is accidentally given information that was not available at the time, or numbers that were later revised. Turnleaf uses data as it stood on each date to avoid the problem. “Institutions should not act on a forecast not built on reliable data,” Denev said.</p>
+<p>Clients include hedge funds, banks, central banks and governments. They can subscribe directly, connect through an API or reach the forecasts through Marquee, Goldman Sachs' platform for institutional clients.</p>
+<p>The new funding will broaden the coverage. Turnleaf plans to add forecasts for economic growth and unemployment, continue developing its MARCOS-2 service and launch an AI agent called MARCOS-3. It will also expand its sales team and hire engineers in Bucharest, where it has an office.</p>
+<p>Elina Halatcheva, managing partner at BrightCap, summed up the demand by noting that every macro investor wants to know where the economy is going “before the market works it out.”</p>
+<p>The past few years have made the value of that obvious. Inflation caught many forecasters by surprise earlier this decade, and an accurate early signal can influence decisions about interest rates, bonds and currencies.</p>
+<p>Turnleaf's advantage is that its product can be judged. Every month brings new official figures, and each one shows whether the model was right. That is a demanding way to run a business, and also the most convincing form of marketing it could have.</p>
+<p>Source: The Recursive — <a href="https://www.therecursive.com/turnleaf-analytics-raises-eur4-8m-backed-by-fuel-ventures-and-brightcap-ventures/">“Turnleaf Analytics Raises €4.8M, Backed by Fuel Ventures and Brightcap Ventures”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/maxrestfffdefault.jpg?w=1080"/>
+</item>
+<item>
+<title>simpleclub Raises About $10.7 Million to Bring AI Job Training to the US</title>
+<link>https://www.yourinfodaily.com/p/simpleclub-raises-10-7-million-mayfair-us-expansion-ai-training</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/simpleclub-raises-10-7-million-mayfair-us-expansion-ai-training</guid>
+<pubDate>Thu, 24 Dec 2026 04:15:27 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>German training platform simpleclub raised about $10.7M from Mayfair Equity Partners, its new majority owner, to expand in the US.</description>
+<content:encoded><![CDATA[<p><strong>Mayfair Equity Partners becomes majority owner of the German learning platform.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/simpleclub_nico-schork-und-alex-giesecke-2_bearbeitet.jpg"/></figure>
+<p>simpleclub, a German company that uses AI to train apprentices and skilled workers, has secured €10 million, or about $10.7 million, in growth capital from Mayfair Equity Partners.</p>
+<p>The deal also changes who is in charge. Mayfair, a London investment firm, becomes the majority shareholder, EU-Startups reported on December 18. The company did not disclose a valuation or the exact size of Mayfair's holding.</p>
+<p>Nicolai Schork and Alexander Giesecke founded simpleclub in 2015. It has since grown into a workplace learning platform with more than 1,000 customers, among them Amazon, Bosch, Deutsche Bahn and Siemens.</p>
+<p>The product covers more than 60 vocational training programs. An AI trainer helps people learn, drawing on a library of over 100,000 verified pieces of content. That word, verified, is a selling point. In technical trades, a wrong answer from a chatbot can lead to a safety problem or an expensive mistake.</p>
+<p>simpleclub also handles the administrative side. Companies can track progress through digital reports and manage their apprenticeship programs, with additional features for planning due in the second half of 2027.</p>
+<p>The new money will go toward AI development and international growth, with the United States first in line. Germany's apprenticeship system, which combines classroom learning with paid work, is admired around the world. American employers have shown growing interest in similar programs as they struggle to find skilled people.</p>
+<p>The shortage is well documented. US manufacturing could need as many as 3.8 million new workers by 2033, and up to half of those jobs could go unfilled, according to a 2024 study by The Manufacturing Institute and Deloitte.</p>
+<p>simpleclub has a useful way in. It has a strategic partnership with the Federation for Advanced Manufacturing Education, known as FAME, a network that works with more than 500 companies and community colleges. Several of its existing customers also have operations in the US. “Many of our customers operate internationally,” said Alexander Powell, the chief sales officer.</p>
+<p>Yusuf Hoballah, a partner at Mayfair, said the company has already gained considerable traction in America. Entry into other countries is planned for 2027.</p>
+<p>A majority sale is different from an ordinary venture round. The founders are giving up control, and in return they gain an owner with the resources to support a costly expansion. Schork described the mission in simple terms, saying every company should have the skilled professionals it needs.</p>
+<p>Selling training in the United States will require some adjustment. Apprenticeships are less common there, standards vary from state to state, and community colleges play a much larger role. simpleclub's approach was shaped by a country with a long tradition of learning on the job. Its next challenge is helping another one build that habit.</p>
+<p>Source: EU-Startups — <a href="https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/">“With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/simpleclub_nico-schork-und-alex-giesecke-2_bearbeitet.jpg?w=1080"/>
+</item>
+<item>
+<title>Sarah Kinsley Turns a Closing Movie Theater Into a Heartbreak Machine</title>
+<link>https://www.yourinfodaily.com/p/sarah-kinsley-turns-a-closing-movie-theater-into-a-heartbreak-machine</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/sarah-kinsley-turns-a-closing-movie-theater-into-a-heartbreak-machine</guid>
+<pubDate>Thu, 24 Dec 2026 04:00:45 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>The official video for ‘The Look That Never Ends’ stars Madison Hu and Luke Nieves in a story about the fragility of memory.</description>
+<content:encoded><![CDATA[<p><strong>The official video for ‘The Look That Never Ends’ stars Madison Hu and Luke Nieves in a story about the fragility of memory.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/ama-hi-sarah-kinsley-here-ask-me-anything-v0-cfxx2fabaakg1.webp"/></figure>
+<p>Sarah Kinsley’s “The Look That Never Ends” has received an elaborate official music video, released December 2. The New York-based indie-pop artist builds the visual around a closing movie theater and a single reel of film, using cinema itself to explore the difficulty of moving beyond a painful memory.</p>
+<p>The story begins with Kinsley learning that the theater she loves is shutting down. She returns to watch footage of a past relationship, in which Madison Hu plays a version of the singer opposite Luke Nieves. The relationship plays out on the theater screen, but revisiting the images does not change the way the story ends.</p>
+<p>In Universal Music Canada's announcement, Kinsley described the concept in terms of the way a repeatedly played recording gradually deteriorates. The film footage becomes more damaged with each viewing, giving physical form to the idea that even memories we hold especially close cannot remain entirely unchanged. It is a thoughtful use of the relationship between sound, image and the passage of time.</p>
+<p>Hu's screen credits include Netflix's The Altruists and Avatar: The Last Airbender, while Nieves has appeared in Til Death Do Us Part. Their presence helps the video operate as a narrative short rather than relying exclusively on the artist's performance.</p>
+<p>The song appears on Fleeting (Forever), an expanded release that builds on Kinsley's Fleeting EP. The collection includes “Truth Of Pursuit,” “Lonely Touch,” “Reverie” and “After All,” a collaboration with Paris Paloma. Kinsley's debut full-length record, Escaper, arrived in 2024, following a series of EPs that established her distinctive approach to alternative pop and dream-pop songwriting.</p>
+<p>The release also arrives ahead of a significant touring year. Kinsley is scheduled to make appearances in Australia in February 2027 before supporting Carly Rae Jepsen on the North American Day and Night Tour in May. The announced itinerary includes New York's Madison Square Garden as well as dates in Toronto, Montreal and numerous American cities.</p>
+<p>For listeners discovering Kinsley, this new video is an invitation to see how closely her songwriting relates to the possibilities of cinematic storytelling. Its central premise is both familiar and unsettling: revisiting a memory cannot restore the moment that created it. Watch the official music video below, then explore Fleeting (Forever) in full.</p>
+<p>Sources:</p>
+<p>Official music video: https://www.youtube.com/watch?v=L8O85pQIOL0</p>
+<p>Universal Music Canada: https://www.universalmusic.ca/2026/12/02/indie-pop-sensation-sarah-kinsley-releases-new-music-video-for-the-look-that-never-ends/</p>
+<p>Artist website and tours: https://www.sarahkinsleymusic.com/</p>
+<p>Official release: https://sarahkinsley.lnk.to/FleetingForever</p>
+<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/L8O85pQIOL0"></iframe>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/ama-hi-sarah-kinsley-here-ask-me-anything-v0-cfxx2fabaakg1.webp?w=1080"/>
+</item>
+<item>
+<title>XIOS/3 Discloses $12.8 Million in Backing for a New Way for AI to Write Software</title>
+<link>https://www.yourinfodaily.com/p/xios-3-discloses-12-8-million-ai-software-format-sweden</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/xios-3-discloses-12-8-million-ai-software-format-sweden</guid>
+<pubDate>Wed, 23 Dec 2026 23:30:12 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Sweden&#x27;s XIOS/3 disclosed about $12.8M in backing from Xcerion and others for a compact format that lets AI build apps without long code.</description>
+<content:encoded><![CDATA[<p><strong>The Swedish company wants AI models to produce compact blueprints in place of lengthy code.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/karl-hyltberg_martin-ekdal_xios3_foto_bjorn-lisinski-2-300x281.jpg"/></figure>
+<p>XIOS/3, a Swedish company with an unconventional idea about how AI should build software, has disclosed €12 million, or about $12.8 million, in backing.</p>
+<p>The investors are angels and family offices, including Xcerion and M2 Asset Management, with additional support from Sweden's innovation agency, Vinnova. The figure comes with a caveat. The company's December 21 announcement says it includes the original research, development and patent work done by Xcerion, and it does not say how much is newly invested cash. No valuation was given.</p>
+<p>AI tools that write software usually produce code in the same programming languages people use. XIOS/3 believes that is wasteful. Those languages were designed for humans to read and write, and a complete application can run to thousands of lines. Each line costs money to generate, because AI companies pay for computing power based largely on how much text their models produce.</p>
+<p>Its alternative is a compact format that describes what an application should do. Software from XIOS/3 then runs that description on a phone, computer or other device. A shorter output should mean lower costs and less strain on the data centers behind AI services. The company also says it will make applications easier to maintain and more secure.</p>
+<p>“We've built XIOS/3 to be the AI output format,” said Karl Hyltberg, the chief executive and a cofounder.</p>
+<p>The first product, XIOS/3 Studio, works with Anthropic's Claude, and support for additional models is planned. Access is through a public waitlist, with users being admitted in groups. A Swedish cloud company called CloudBackend will provide the services needed to run and earn money from finished apps.</p>
+<p>XIOS/3 holds 20 US patents, a substantial portfolio for a company at this stage. Much of the work behind it began at Xcerion, chaired by Daniel Arthursson, who has founded several internet companies. Xcerion once owned iCloud.com and sold it to Apple, and the proceeds from that deal established the family office that is now supporting XIOS/3.</p>
+<p>The problem the company describes is real. Businesses using AI to write software are paying close attention to what it costs, and generated code still has to be reviewed, fixed and updated by someone.</p>
+<p>Changing how software is made is another matter. Developers have decades of tools, habits and skills built around existing languages, and AI models have learned from enormous amounts of code written in them. A new format has to be considerably better to persuade people to leave that behind.</p>
+<p>The announcement did not include users, revenue or independent test results. The waitlist should begin to supply some answers, once developers outside the company can judge whether the savings are as large as promised.</p>
+<p>Source: PR Newswire — <a href="https://www.prnewswire.com/news-releases/xios3-unveils-the-format-ai-will-write-software-in-instead-of-code-302972766.html">“XIOS/3 Unveils the Format AI Will Write Software in, Instead of Code”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/karl-hyltberg_martin-ekdal_xios3_foto_bjorn-lisinski-2-300x281.jpg?w=1080"/>
+</item>
+<item>
+<title>Fonder Raises $500,000 to Put AI Agents in Charge of Company Cash Flow</title>
+<link>https://www.yourinfodaily.com/p/fonder-raises-500000-pre-seed-ai-treasury-argentina-plug-and-play</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/fonder-raises-500000-pre-seed-ai-treasury-argentina-plug-and-play</guid>
+<pubDate>Wed, 23 Dec 2026 23:22:00 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Argentine fintech Fonder raised $500K from Plug and Play, Natan VC and Latitud Ventures for AI agents that manage treasury at midsize firms.</description>
+<content:encoded><![CDATA[<p><strong>The Argentine startup&#x27;s CEO saw his family&#x27;s business fail after nearly 50 years.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imalucas_valeggiani_federico_lenci_and_alejo_lovalloges-1.jpg"/></figure>
+<p>Fonder, an Argentine fintech that uses AI agents to manage cash for midsize companies, has raised $500,000 in pre-seed funding.</p>
+<p>Plug and Play, Natan VC and Latitud Ventures backed the round, LatamList reported on December 18. Angel investors with experience at OpenAI, Google, Meta, Mercado Libre, Globant and Kavak also took part. Startups Latam noted that Natan VC is the investment arm of Argentine bank BIND, which could prove useful to a company whose product depends on connecting to banks. The valuation was not disclosed.</p>
+<p>Lucas Valeggiani, Federico Lenci and Alejo Lovallo founded the company in 2025. For Valeggiani, the chief executive, the subject is personal. His grandfather's home appliance business collapsed in 2017 after almost 50 years, according to Ecosistema Startup, which reported that the family had managed its cash using paper records, spreadsheets and more than ten bank accounts.</p>
+<p>Many midsize companies still work in a similar way. They are too large for one person to keep everything straight and too small to afford a full treasury department. Someone has to log in to several banks, match payments against invoices and work out whether there will be enough money for suppliers next week.</p>
+<p>Fonder connects to a company's banks, accounting software and payment platforms and does that work automatically. Its agents reconcile transactions, forecast cash flow, flag potential shortfalls and prepare supplier payments.</p>
+<p>Early growth has been quick. Since launching in October 2025, Fonder has increased revenue by an average of 41% a month. It expects to finish 2026 with more than $250,000 in annual revenue. It has customers in seven countries, although 90% are in Argentina.</p>
+<p>There may be no better place to learn the business. Argentine companies have lived with high inflation, shifting currency rules and tight credit, conditions that punish anyone who loses track of cash. A tool that holds up there has been through a demanding test.</p>
+<p>The company has shared a detailed plan for the money. About 65% will go to product development and hiring, 25% to commercial growth and 10% to licenses and certifications. In 2027, it intends to enter the United States, initially serving companies that have operations in Latin America. That is a sensible way in, since those customers face the same complexity Fonder already understands.</p>
+<p>Trust will be the main obstacle. Forecasting cash is one thing, and letting software prepare payments is another. Fonder will need to show finance teams that its agents are accurate and that people remain able to check their work.</p>
+<p>The amount raised is small, but the need is widespread and the founder's motivation is easy to understand. Fonder is building the tool that might have given his family's company more warning.</p>
+<p>Source: LatamList — <a href="https://latamlist.com/fonder-raises-500k-to-automate-treasury-management/">“Fonder raises $500K to automate treasury management”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imalucas_valeggiani_federico_lenci_and_alejo_lovalloges-1.jpg?w=1080"/>
+</item>
+<item>
+<title>Meyhem Lauren Sets the Table With ‘Crystals &amp; Flakes’</title>
+<link>https://www.yourinfodaily.com/p/meyhem-lauren-sets-the-table-with-crystals-flakes</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/meyhem-lauren-sets-the-table-with-crystals-flakes</guid>
+<pubDate>Wed, 23 Dec 2026 21:45:22 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>The Queens rapper closes his guest-free Table For One project with a Real Bad Man-produced track and an official video directed by Shotbycose.</description>
+<content:encoded><![CDATA[<p><strong>The Queens rapper closes his guest-free Table For One project with a Real Bad Man-produced track and an official video directed by Shotbycose.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/25157b92-a524-4bc1-81d3-687ce38aeab4.avif"/></figure>
+<p>Meyhem Lauren has released an official music video for “Crystals &amp; Flakes,” the final track on his eleven-song project Table For One. The video arrived in early December 2026, with the Queens rapper working alongside producer Real Bad Man and director Shotbycose.</p>
+<p>The album's title is especially appropriate considering how Lauren approached its recording. Table For One contains no guest verses, allowing the rapper to remain at the center of each track. At the same time, a substantial group of producers contributed distinct musical settings for him to work within. The project's Bandcamp release credits include DJ Muggs, The Alchemist, Buckwild, Daringer, IceRocks, Ern Dogg, Ghost Dave, Real Bad Man and Don D.</p>
+<p>For listeners exploring the record, “Crystals &amp; Flakes” is a particularly useful introduction because it brings the project to its conclusion. Real Bad Man handles the production, while Lauren's lyrics and performance carry the track without a featured vocalist. The record follows songs with evocative titles such as “The Centurion Lounge,” “Oceanic Treasures” and “Jerk Turkey Wings,” giving audiences a sense of how the album's imagery extends through its track list.</p>
+<p>The official music video is credited to Shotbycose. Coverage from Buymixtapes describes the visual as taking the song into a coastal setting, an interesting contrast with Lauren's New York roots. The video gives the album's closing track a separate identity beyond the sequence of songs on the full-length project.</p>
+<p>Lauren's catalog has long included collaborations with notable producers in hip-hop. His artist biography describes a career that has involved full projects with DJ Muggs, Harry Fraud, Buckwild, Madlib and Daringer. Those creative relationships put the production lineup for Table For One in perspective: although Lauren approaches this album without guest rappers, the music remains a collaborative endeavor.</p>
+<p>His work has also reached audiences beyond recording through appearances on the television program Fuck, That's Delicious. For an artist whose public identity includes an interest in food, the album's title and track names carry a particularly recognizable character. The new single offers another reason to revisit the range of creative work associated with the Queens musician.</p>
+<p>Watch the official “Crystals &amp; Flakes” music video below and explore the other ten tracks on Table For One.</p>
+<p>Sources:</p>
+<p>Official music video: https://www.youtube.com/watch?v=fwKzzEDPt74</p>
+<p>Album: https://rrcmusicco.bandcamp.com/album/table-for-one</p>
+<p>Insomniac Magazine: https://insomniacmagazine.com/meyhem-lauren-crystals-and-flakes-official-music-video/</p>
+<p>Artist biography: https://www.musicmetricsvault.com/artists/meyhem-lauren/4lph4e07jjlKkioG1bQx95</p>
+<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/fwKzzEDPt74"></iframe>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/25157b92-a524-4bc1-81d3-687ce38aeab4.avif"/>
+</item>
 <item>
 <title>Knifeplay’s ‘Joy’ Explores the Difficult Search for Meaning</title>
 <link>https://www.yourinfodaily.com/p/knifeplays-joy-explores-the-difficult-search-for-meaning</link>
@@ -196,49 +357,6 @@
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/id-5247932000025440375-emma-negrete-email-pitch.jpg?w=1080"/>
 </item>
 <item>
-<title>vvsmygwen Connects London Drill and Lagos Cool on Her Debut Project CLEOTRAPA</title>
-<link>https://www.yourinfodaily.com/p/vvsmygwen-connects-london-drill-and-lagos-cool-on-her-debut-project-cleotrapa</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/vvsmygwen-connects-london-drill-and-lagos-cool-on-her-debut-project-cleotrapa</guid>
-<pubDate>Wed, 23 Dec 2026 19:00:08 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>U.K.-Nigerian rapper vvsmygwen blends London drill and Nigerian alté on CLEOTRAPA, her 2026 debut project featuring “99 Problems” and “Bonnie.”</description>
-<content:encoded><![CDATA[<p><strong>The U.K.-Nigerian rapper once thought about quitting. Now The FADER has her on its list of artists to root for in 2027.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/519b1b46d353c5d6e59c50f6017e60bd.399x399x1.jpg"/></figure>
-<p>There was a point when <a href="https://www.instagram.com/vvsmygwen/">vvsmygwen</a> wanted to walk away from music. <a href="https://vemediaonline.co.uk/23-female-uk-rappers-to-listen-to-in-2026/">VE Media</a> says she admitted as much in an earlier interview with the outlet. It is a strange thing to read after the year she just had.</p>
-<p>In October the U.K.-Nigerian rapper released her debut project, <a href="https://music.apple.com/ng/artist/vvsmygwen/1756124475">CLEOTRAPA</a>, an 11-song set that treats London and Lagos like two ends of the same street. By December, <a href="https://www.thefader.com/2026/12/17/new-artists-to-watch-2027">The FADER</a> had named her one of 15 artists it is rooting for in 2027, pointing to the way she crosses London drill with Nigeria's alté scene. (The project shares its name with New York rapper Cleotrapa, but this is a different artist.)</p>
-<p>The guest list tells you where her head is. “Bonnie” brings in Tochi Bedford and Igwe Aka, and “99 Problems” features deed0t. The production stays cold and spacious, which leaves plenty of room for a delivery that is playful one second and dismissive the next. She rarely sounds like she is trying to win you over. That is the charm.</p>
-<p>The videos have done a lot of the introducing. <a href="https://www.youtube.com/watch?v=p1mTj0LYLyQ">“99 Problems”</a> went up on her channel on October 5, right alongside the project. <a href="https://www.youtube.com/watch?v=Kiv7egtQceM">“No Tears”</a> followed on October 25 and has already passed 50,000 views.</p>
-<p>The one that set the year in motion, though, was <a href="https://www.youtube.com/watch?v=aGuBJMuOMjk">“Jimmy Choo.”</a> The song is just 1 minute and 29 seconds long on <a href="https://music.apple.com/us/song/jimmy-choo/1867224496">Apple Music</a>, and its January video was filmed in Lagos. It has more than 67,000 views, the most of the clips we found on her channel. For an independent rapper, that is a solid way to open a year.</p>
-<p>From there she kept the releases coming. “H M,” short for “Hannah Montana,” paired her with Luwa.Mp4, another link to the Nigerian underground. “Invoice” and “MOBO” followed in the same year. Listeners who go further back will find “Riks On” from 2024, and may also come across her previous stage name, Gwen Stacy.</p>
-<p>What makes her worth your time right now is that the crossover does not feel like a strategy. Plenty of artists visit another city's sound for a single. vvsmygwen sounds like she lives in both places at once, rapping with London's sharpness over beats that carry the loose, stylish feel of alté.</p>
-<p>CLEOTRAPA is a quick listen, so play it front to back. If you only have ninety seconds, “Jimmy Choo” will tell you what you need to know. Follow her at @vvsmygwen.</p>
-<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/Kiv7egtQceM"></iframe>
-<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/p1mTj0LYLyQ"></iframe>
-<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/aGuBJMuOMjk"></iframe>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/519b1b46d353c5d6e59c50f6017e60bd.399x399x1.jpg?w=1080"/>
-</item>
-<item>
-<title>Jerad Finn Went From Making Short Films to Building His Own Pop World</title>
-<link>https://www.yourinfodaily.com/p/jerad-finn-went-from-making-short-films-to-building-his-own-pop-world</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/jerad-finn-went-from-making-short-films-to-building-his-own-pop-world</guid>
-<pubDate>Wed, 23 Dec 2026 18:30:40 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Independent pop artist Jerad Finn makes his own songs and videos. His latest, “missing us,” closes a year that began with “love of my life.”</description>
-<content:encoded><![CDATA[<p><strong>Since his December 2025 debut single, the 21-year-old independent artist has moved from lyric videos to full music videos.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/ab67616100005174fd6d976df61bfbbb9072f79d.jpg"/></figure>
-<p>Scroll far enough down <a href="https://www.youtube.com/channel/UC-CS2cIYbwAkJjOPmmT0drA">Jerad Finn's YouTube channel</a> and the songs disappear. What you find instead are short films, including <a href="https://www.youtube.com/watch?v=LMEqpmPVn78">“Wedding March,”</a> which he labels as an NYU project made for a 2023 class at the Tisch School of the Arts. The music came later. The eye for a scene was already there.</p>
-<p>That background makes sense of his newest release. <a href="https://www.youtube.com/watch?v=EuW7uLnG4Ck">“missing us”</a> arrived December 10 with an official video, and the credits are about as short as they get. The song and the video are both listed as created and distributed by Finn, with additional vocals from Lleyton Allen. It is a song about someone from your past who suddenly wants to talk again, and the confusion that comes with still caring.</p>
-<p>A month earlier he released <a href="https://www.youtube.com/watch?v=-VpO_jNpz38">“do you really need the drugs?”</a>, another self-made song and video. The title is direct and so is the writing. He is singing to someone who keeps choosing the party over a real connection, and he sounds more worried than judgmental. It is the sort of subject that can turn preachy in a hurry. Keeping it as a conversation between two people is what makes it work.</p>
-<p>Finn, who turned 21 in July according to <a href="https://music.apple.com/us/artist/jerad-finn/1853742856">Apple Music</a>, is still early in this. His first single there, “love of my life,” came out in December 2025, and he wrote, performed and produced it himself, as noted on its <a href="https://www.youtube.com/watch?v=VJGjbYN9bSg">official lyric video</a>. In 2026 he followed it with “pretty things” and “sweetness” in May, then “all i need” over the summer.</p>
-<p>Look at that list and you can watch him build. The first releases came with lyric videos. The last two came with full music videos. Each step added one more thing he had to learn, and he did the learning in public.</p>
-<p>The numbers are small for now. His recent videos are sitting in the hundreds of views, and we think that is worth saying out loud, because this is what the beginning looks like for most independent artists. There is no label name in his credits and no long list of collaborators. There is one person with a camera, a stack of songs and a habit of finishing things.</p>
-<p>It also means you would be early. Pop is full of artists who hire someone to figure out what their songs look like. Finn started with the pictures and worked his way to the hooks, and his lowercase titles and plainspoken lyrics already feel like they belong to one person.</p>
-<p>Start with “missing us,” go back to “do you really need the drugs?” and then watch one of the short films. You will hear the songs differently.</p>
-<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/EuW7uLnG4Ck"></iframe>
-<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/-VpO_jNpz38"></iframe>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/ab67616100005174fd6d976df61bfbbb9072f79d.jpg?w=1080"/>
-</item>
-<item>
 <title>Savitar Raises $45 Million to Build an AI Operating System for Energy Utilities</title>
 <link>https://www.yourinfodaily.com/p/savitar-raises-45-million-ai-operating-system-energy-utilities</link>
 <guid isPermaLink="true">https://www.yourinfodaily.com/p/savitar-raises-45-million-ai-operating-system-energy-utilities</guid>
@@ -259,119 +377,6 @@
 <p>Many AI companies are trying to break into heavy industry from the outside. Savitar is coming from the other direction, with people already in the field and software being built around the work they do.</p>
 <p>Source: Business Standard — <a href="https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-workforce-expansion-to-up-to-1-000-126121801191_1.html">“Savitar raises $45 million, eyes workforce expansion to up to 1,000”</a></p>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imasvvvvges-1.jpg?w=1080"/>
-</item>
-<item>
-<title>Folio Raises $250,000 in Token Sale to Bring Tokenized US Stocks to Vietnam</title>
-<link>https://www.yourinfodaily.com/p/folio-raises-250000-metadao-tokenized-us-stocks-vietnam</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/folio-raises-250000-metadao-tokenized-us-stocks-vietnam</guid>
-<pubDate>Wed, 23 Dec 2026 16:45:34 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Folio raised $250K in a public sale on MetaDAO to expand an app that lets people in Vietnam and other emerging markets buy tokenized US stocks.</description>
-<content:encoded><![CDATA[<p><strong>Retail buyers, not venture firms, funded the early-stage trading app through MetaDAO.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/b6c378ed-8702-4200-815c-2052fca6699e.png"/></figure>
-<p>Folio, a mobile app that offers people in emerging markets a way to buy digital versions of US stocks, has raised $250,000 through a public sale on MetaDAO.</p>
-<p>The sale ran from December 14 to December 18, Ventureburn reported. It was not a conventional venture round. Individual participants supplied the money, the total was capped, and no venture firms were named. Folio did not disclose a valuation.</p>
-<p>Mikail Rahman founded the company to address a problem of access. Opening a brokerage account in the United States can be difficult or impossible for someone living elsewhere, even when all they want is a small piece of a company they already know.</p>
-<p>Tokenized stocks are one attempt at a solution. A token is issued to track the value of a real share, then traded on a blockchain. Folio lets users buy fractions, so someone could own a sliver of Nvidia without paying for a full share. Trades are settled on Solana.</p>
-<p>Several companies issue these tokens, and prices can vary between them. Folio works with issuers including xStocks, Ondo and Backpack, routing each order while showing the user one price. It has also built tools that would let digital banks and remittance apps offer the same service inside their own products, which could prove a faster way to grow than signing up customers one by one.</p>
-<p>The company is at a very early stage. Its sale page showed about 50 users in Vietnam, with average deposits of roughly $50. Trinidad and Tobago is the next market on its list.</p>
-<p>The setting is changing quickly. Vietnam began testing rules for crypto asset markets in 2025, and tokenized assets around the world were valued at close to $4.9 billion this month, according to the report.</p>
-<p>Buyers should understand what they are getting. A tokenized stock may not come with the same rights as an ordinary share, such as voting, and its value depends on the issuer honoring its commitments as well as on the performance of the company behind it. Rules differ from country to country and are still being written in many of them.</p>
-<p>Rahman has identified public perception as the main risk to the business. That is a fair concern in a field where enthusiasm has often run ahead of protection for ordinary customers.</p>
-<p>The way Folio raised its money matches what it sells. It went to individual participants online and skipped the traditional gatekeepers, which is the experience it hopes to give people buying stocks.</p>
-<p>At $250,000, the round buys time to answer basic questions. The company needs to show that people will come back, trust it with larger amounts and tell their friends. Fifty users is a beginning, and what happens in Vietnam will determine whether it becomes more than that.</p>
-<p>Source: Ventureburn — <a href="https://ventureburn.com/folio-raises-250k-tokenized-us-stocks/">“Folio Raises $250K Public Sale for Tokenised US Stocks in Vietnam”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/b6c378ed-8702-4200-815c-2052fca6699e.png?w=1080"/>
-</item>
-<item>
-<title>Aktoria Robotics Raises $6 Million Seed Led by Accel for Robot Training Data</title>
-<link>https://www.yourinfodaily.com/p/aktoria-robotics-raises-6-million-seed-led-by-accel-for-robot-training-data</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/aktoria-robotics-raises-6-million-seed-led-by-accel-for-robot-training-data</guid>
-<pubDate>Wed, 23 Dec 2026 12:15:18 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>San Francisco&#x27;s Aktoria Robotics raised a $6 million seed round led by Accel to scale teleoperation data collection for humanoid and mobile robots.</description>
-<content:encoded><![CDATA[<p><strong>The Y Combinator-backed San Francisco startup collects real-world teleoperation data for robot foundation models.</strong></p>
-<figure><img alt="Aktoria Robotics" src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imaakroges-1.jpg"/></figure>
-<p><a href="https://www.aktoria.com/">Aktoria Robotics</a>, a San Francisco startup that gathers the real-world data robots need to learn, has raised $6 million in seed funding, FinSMEs reported on December 15, 2026.</p>
-<p>Accel led the round, with participation from Y Combinator and angel investors.</p>
-<p>Aktoria runs a teleoperation data platform for robot foundation models. Human operators remotely control robots through real tasks, and the resulting recordings become training data for the AI models that will eventually let robots act on their own. The company also offers remote operation for robots already deployed in the field.</p>
-<p>The new funding will go toward scaling that data collection. Aktoria plans to capture teleoperation data from mobile manipulators and humanoid robots performing end-to-end tasks inside working facilities, rather than in controlled lab settings.</p>
-<p>The company is led by CEO and co-founder Jaskaran Singh Walia and CTO and co-founder Shreenabh Agrawal.</p>
-<p>Data has become one of the main constraints in robotics. Language models trained on the open internet, but there is no comparable public archive of robots folding, sorting, lifting and assembling. Companies building general-purpose robot brains need large volumes of high-quality physical demonstrations, and startups like Aktoria are positioning themselves as suppliers of that raw material.</p>
-<p>Backing from Accel and Y Combinator puts Aktoria among a growing group of young companies betting that the picks-and-shovels side of the robotics boom will be as valuable as the robots themselves.</p>
-<p>Source: FinSMEs — <a href="https://www.finsmes.com/2026/12/aktoria-robotics-raises-6m-in-seed-funding.html">“Aktoria Robotics Raises $6M in Seed Funding”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imaakroges-1.jpg?w=1080"/>
-</item>
-<item>
-<title>Pragma Raises $1.75 Million Seed to Help Companies Make Better Decisions With AI</title>
-<link>https://www.yourinfodaily.com/p/pragma-raises-1-75-million-seed-decision-intelligence-brazil</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/pragma-raises-1-75-million-seed-decision-intelligence-brazil</guid>
-<pubDate>Wed, 23 Dec 2026 11:52:23 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Brazil&#x27;s Pragma raised a $1.75M seed round led by Caravela Capital for AI that measures the financial impact of business decisions.</description>
-<content:encoded><![CDATA[<p><strong>The Brazilian startup has five paying clients after four months in business.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pragma-team-1-768x548.jpg"/></figure>
-<p>Pragma, a Brazilian startup that uses AI to show companies what a decision is likely to cost or earn them, has raised $1.75 million in seed funding.</p>
-<p>Caravela Capital led the round, with BluStone Capital, Magma Partners and angel investors participating, LatamList reported on December 18. The valuation was not disclosed.</p>
-<p>Arthur Lawrence and Vinicius Galera founded the company, which works in a field known as decision intelligence. The term covers the use of data and models to improve how a business makes choices, then to measure what those choices actually did to the bottom line.</p>
-<p>Its platform, Signal, combines AI with statistical models. It concentrates on two areas where small decisions add up quickly, supply chain management and revenue growth. A distributor deciding how much stock to hold, or a consumer brand weighing a discount, can use it to compare the financial effect of different options before committing.</p>
-<p>Pragma is targeting consumer goods, pharmaceuticals, retail and distribution. Those industries have something in common. They make thousands of repetitive decisions about price, inventory and promotion, often with thin margins, and a slight improvement repeated across all of them can be worth a lot of money.</p>
-<p>The company says it has seen that potential in the data. It has analyzed information from 16 businesses and found opportunities to raise EBITDA margins by two to six percentage points. That measure looks at operating profit before items such as interest and taxes. For a company earning a 10% margin, a gain at the top of that range would be transformative.</p>
-<p>An opportunity on paper is not the same as a result, of course. Pragma has been operating for only four months, and the figures describe what it believes clients could achieve. How much of that shows up in their accounts will be the true test.</p>
-<p>Five clients are already paying for it. According to Descubre VC, the company has a team of seven.</p>
-<p>The money will be used to expand in Brazil, the United States and the United Kingdom, to hire and to promote decision intelligence as a category. Three countries is an ambitious plan for a business so young. It suggests the founders believe the problem looks much the same wherever a company moves goods and sets prices.</p>
-<p>The investment also reflects a shift in how businesses think about AI. The first wave of tools promised to complete tasks faster by drafting emails, summarizing meetings or answering customers. Pragma is making a different argument, that the greater value lies in choosing the right thing to do in the first place.</p>
-<p>That can be harder to sell, because the benefit is less visible than an hour saved. It is easier to defend, though, if the software can point to a decision and put a number beside it. Pragma now has the funding to collect more of those numbers.</p>
-<p>Source: LatamList — <a href="https://latamlist.com/pragma-raises-1-75m-in-seed-round/">“Pragma raises $1.75M in seed round”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pragma-team-1-768x548.jpg?w=1080"/>
-</item>
-<item>
-<title>Baseten Raises $3 Billion Series G at $30 Billion Valuation as AI Inference Demand Surges</title>
-<link>https://www.yourinfodaily.com/p/baseten-raises-3b-series-g-30b-valuation-ai-inference</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/baseten-raises-3b-series-g-30b-valuation-ai-inference</guid>
-<pubDate>Wed, 23 Dec 2026 04:05:38 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>AI inference company Baseten raised a $3B Series G at a $30B valuation led by Sands Capital and Altimeter Capital as its revenue run rate tripled.</description>
-<content:encoded><![CDATA[<p><strong>Sands Capital and Altimeter Capital lead the round, which closed in two tranches just months after a $1.5 billion raise.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/baseten.png"/></figure>
-<p>Baseten, a San Francisco company that provides infrastructure for running AI models, has raised $3 billion in a Series G at a $30 billion valuation.</p>
-<p>Sands Capital and Altimeter Capital led the round, which came together in two tranches at valuations of $26 billion and $30 billion. Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons and 01A were among the other investors.</p>
-<h3>What Baseten Does</h3>
-<p>Baseten specializes in AI inference, the work of running trained models to answer queries and power applications. Its platform includes an AI gateway, guardrails and sandboxes for AI agents, helping companies manage multiple models in production. A product called Loops lets businesses post-train open-weight models on their own data.</p>
-<p>Its customers include Canva, Cognition, Coinbase, Datadog and HubSpot.</p>
-<h3>Rapid Growth</h3>
-<p>Baseten says its annual revenue run rate has tripled, though it did not disclose a dollar figure. The round follows a $1.5 billion raise in June at valuations of $11 billion and $13 billion, led by Altimeter with Conviction, Spark Capital, Sands and Wellington Management participating. That means Baseten's valuation has more than doubled in roughly six months.</p>
-<h3>Why It Matters</h3>
-<p>Inference has become the fastest-growing part of AI spending. Every chatbot answer, coding agent action and AI-generated image requires inference, and as businesses move AI into production, they need infrastructure that can serve models reliably, quickly and cheaply. Companies that specialize in that layer have become some of the most valuable private firms in the industry.</p>
-<p>Nvidia's participation adds a strategic dimension, aligning Baseten with the dominant supplier of AI chips. The Loops product also points to a broader trend: rather than relying solely on the largest closed models, more companies want to customize open-weight models on their own data and run them efficiently. Baseten is positioning itself to handle both.</p>
-<p>Baseten counts Cognition among its customers. Cognition, the maker of the Devin coding agent, announced its own $3 billion-plus raise the same day.</p>
-<h3>Source</h3>
-<p>TechCrunch — <a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/">"Inference startup Baseten raises $3B at $30B valuation"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/baseten.png?w=1080"/>
-</item>
-<item>
-<title>Pangram Raises $50 Million Series A Led by a16z to Detect AI-Generated Text, Images and Video</title>
-<link>https://www.yourinfodaily.com/p/pangram-raises-50m-series-a-a16z-ai-content-detection</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/pangram-raises-50m-series-a-a16z-ai-content-detection</guid>
-<pubDate>Tue, 22 Dec 2026 17:15:52 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>AI detection company Pangram raised a $50M Series A led by Andreessen Horowitz to train more advanced models that identify AI-generated text, images and video.</description>
-<content:encoded><![CDATA[<p><strong>The New York startup, formerly known as Checkfor.ai, will speed up research on more advanced detection models.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pangram_founders_e66c7f8834.webp"/></figure>
-<p>Pangram, a startup that builds software to detect AI-generated content, has raised a $50 million Series A led by Andreessen Horowitz.</p>
-<p>FirstMark, Menlo Ventures, Haystack and ScOp Venture Capital also participated.</p>
-<h3>What Pangram Does</h3>
-<p>Pangram's tools identify whether text, images and videos were created by AI. Its text checker can detect writing produced by major chatbots including ChatGPT, Claude and Gemini. The company says independent researchers ranked its detector the most accurate available, though the announcement did not name the researchers.</p>
-<p>Founded in New York in 2023 by Max Spero and Bradley Emi, the company was previously known as Checkfor.ai. "We built Pangram because we believe in the inherent value of human creativity," Spero said.</p>
-<h3>How It Will Use the Funding</h3>
-<p>Pangram plans to accelerate its research timeline, training more advanced detection models to keep pace with rapidly improving AI generators. The company did not disclose its valuation or customer figures.</p>
-<h3>Why It Matters</h3>
-<p>As AI-generated content floods the internet, schools, publishers, employers and platforms are all struggling to tell human work from machine output. Teachers want to know whether essays were written by students, newsrooms need to verify what they publish, and hiring managers face a wave of AI-written applications. Synthetic images and video add risks around fraud and misinformation.</p>
-<p>Detection is a difficult technical problem, and it is a moving target: each new generation of AI models produces content that is harder to distinguish from human work. Earlier detection tools were criticized for false positives that wrongly flagged human writing. A large Series A gives Pangram the resources to invest in the research needed to stay ahead, and expanding from text into images and video broadens its potential market.</p>
-<p>Andreessen Horowitz's lead is notable given the firm's heavy investment in AI generation companies. Backing a detection startup reflects a view that verification will become essential infrastructure as generated content becomes more common.</p>
-<h3>Source</h3>
-<p>Silicon Republic — <a href="https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z">"AI detection start-up Pangram raises $50m in round led by A16z"</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/pangram_founders_e66c7f8834.webp?w=1080"/>
 </item>
 <item>
 <title>Alaska Atmos Points Sale: Buy Now or Wait?</title>
