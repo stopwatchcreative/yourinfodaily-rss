@@ -5,141 +5,162 @@
 <link>https://www.yourinfodaily.com/blog</link>
 <description>Business, music and culture news from YourInfoDaily.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 12:55:46 -0500</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:20:57 -0500</lastBuildDate>
 <atom:link href="https://stopwatchcreative.github.io/yourinfodaily-rss/newsbreak.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>BionIT Labs Raises About $7.2 Million to Bring Its Bionic Hands to Robots</title>
-<link>https://www.yourinfodaily.com/p/bionit-labs-raises-7-2-million-bionic-hands-humanoid-robots</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/bionit-labs-raises-7-2-million-bionic-hands-humanoid-robots</guid>
-<pubDate>Fri, 25 Dec 2026 12:55:46 -0500</pubDate>
+<title>Petrichor AI Raises $3 Million in Record Pre-Seed Round for the Western Balkans</title>
+<link>https://www.yourinfodaily.com/p/petrichor-ai-raises-3-million-pre-seed-record-western-balkans</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/petrichor-ai-raises-3-million-pre-seed-record-western-balkans</guid>
+<pubDate>Sat, 26 Dec 2026 11:20:57 -0500</pubDate>
 <dc:creator>YourInfoDaily</dc:creator>
-<description>Italy&#x27;s BionIT Labs raised about $7.2M toward its Series A to adapt the Adam&#x27;s Hand prosthesis for humanoid robots and expand in the US.</description>
-<content:encoded><![CDATA[<p><strong>The Italian prosthetics maker is testing its technology with European humanoid robot companies.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/bionit-labs-raises-6-7m-series-a-safe-to-develop-robotic-hands.webp"/></figure>
-<p>BionIT Labs, an Italian company that builds bionic hands for people with upper limb differences, has raised €6.7 million, or about $7.2 million, and plans to put the same technology to work on robots.</p>
-<p>The money came through a SAFE, an instrument that converts into shares at a later date, as part of the company's Series A round. Every existing investor returned, EU-Startups reported. That group includes CDP Venture Capital, Simest, Sefea Impact, Fondo per la Ricerca e l'Innovazione and Fondazione Tech and Biomedical. New backers include Eureka! Venture SGR, RIF-T and three investors affiliated with Italian industrial group Faro.</p>
-<p>BionIT Labs was founded in 2018 and is based in Soleto, in the southern Italian province of Lecce. It operates as a benefit corporation and has a US subsidiary in Chattanooga, Tennessee. Giovanni Zappatore is the founder and chief executive.</p>
-<p>Its best-known product is Adam's Hand, a prosthesis controlled by signals from the wearer's muscles. A differential mechanism lets a single motor power four fingers. About 300 people in more than 10 countries use it. The company's lineup also includes Adam's Hand Plus, PRISM and Pulse.</p>
-<p>The robotics version made its first appearance earlier this month at the IEEE Humanoids 2026 conference in Santa Clara, California. BionIT is now running technical evaluations with several European makers of humanoid robots.</p>
-<p>Zappatore sees people and machines as having a shared requirement. Both, he said, need “reliability outside the lab and quick, easy deployment.” The company also plans to use anonymized, aggregated data about how its users grasp objects to improve its robotic hands, an advantage few robotics firms could easily copy.</p>
-<p>Two partnerships support the effort. One is with Tactile Robots, an Italian startup developing autonomous mobile robots for jobs such as moving supplies between hospital departments. The other is a memorandum of understanding signed in October with chipmaker STMicroelectronics to add sensing and on-device AI to Adam's Hand.</p>
-<p>The new funding will be split between robotics, a next generation of prosthetics and commercial growth in Europe and the United States.</p>
-<p>Investors have been warming to the field across the continent. EU-Startups pointed to a string of recent raises in related areas, including €5 million for Pisa's Wearable Robotics in April and €13.8 million for Switzerland's mimic last year.</p>
-<p>What separates BionIT from most of that group is that its hands are already being used by people every day. Robots are the bigger commercial opportunity, but the prosthetics business is what gives the company its proof.</p>
-<p>Source: EU-Startups — <a href="https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots">“Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/bionit-labs-raises-6-7m-series-a-safe-to-develop-robotic-hands.webp?w=1080"/>
+<description>Serbia&#x27;s Petrichor AI raised a $3M pre-seed round led by LAUNCHub Ventures and Day One Capital to build AI agents for sales teams.</description>
+<content:encoded><![CDATA[<p><strong>The Belgrade startup reached $300,000 in annual recurring revenue within nine weeks of launch.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/petrichor-team-780x439.webp"/></figure>
+<p>Petrichor AI, a Belgrade startup only a few months old, has raised €2.6 million, or roughly $3 million, in what The Recursive reports is the largest publicly announced pre-seed round to come out of the Western Balkans.</p>
+<p>LAUNCHub Ventures and Day One Capital co-led the investment. The company did not disclose its valuation.</p>
+<p>Igor Radošević, Viktor Vujičić and Aleksa Lukić founded Petrichor in October. Radošević is chief executive, and Vujičić is chief technology officer. The team has between five and ten people.</p>
+<p>Their product is aimed at a problem most growing companies know well. A sales team keeps its notes in a CRM, marketing works out of its own tools, and customer success learns things on calls that nobody else hears about. Vujičić said each team sees only part of the picture.</p>
+<p>Petrichor connects those sources, pulling data from CRM records, emails, calls and meetings into one shared memory. AI agents then look for patterns across all of it and act on what they find. They can draft outreach, run campaigns and create expansion deals in the CRM when an existing customer looks ready to buy more.</p>
+<p>The early traction is notable. Petrichor reached $300,000 in annual recurring revenue within nine weeks of launching. It has also been using its own product to grow, and says the agents sourced 13 of its last 20 customers. Its clients include Rewardful, Squaretalk, Insightful and CW Carriers.</p>
+<p>That second figure may be the more persuasive one. Plenty of companies sell AI that promises to find customers. Being able to show that it works on your own pipeline is a stronger argument than a demo.</p>
+<p>Petar Tsatchev, a general partner at LAUNCHub Ventures, said companies have spent the past two decades adding “one more tool for every new problem.” He expects the way businesses go to market to be rebuilt around agents that remember conversations and signals. Andras Feher, a principal at Day One Capital, said his firm saw something special in the founders.</p>
+<p>The money will go toward the core technology, hiring, marketing and expansion into the United States, the largest and most competitive market for sales software.</p>
+<p>It is a crowded field, and Petrichor will be up against far bigger companies that already hold much of the data it wants to connect. Speed is its advantage for now.</p>
+<p>The round carries weight beyond the company as well. If this is the largest pre-seed the region has publicly announced, it gives other founders across the Western Balkans a new number to point to when they sit down with investors.</p>
+<p>Source: The Recursive — <a href="https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/">“Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/petrichor-team-780x439.webp?w=1080"/>
 </item>
 <item>
-<title>Clixie AI Raises $1 Million Seed to Grow Its Interactive Video Platform</title>
-<link>https://www.yourinfodaily.com/p/clixie-ai-raises-1-million-seed-cityside-ventures-michigan</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/clixie-ai-raises-1-million-seed-cityside-ventures-michigan</guid>
-<pubDate>Fri, 25 Dec 2026 12:54:57 -0500</pubDate>
+<title>Quantum Systems Hits $11 Billion Valuation With Series D Extension of at Least $100 Million</title>
+<link>https://www.yourinfodaily.com/p/quantum-systems-11-billion-valuation-series-d-extension</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/quantum-systems-11-billion-valuation-series-d-extension</guid>
+<pubDate>Sat, 26 Dec 2026 11:15:39 -0500</pubDate>
 <dc:creator>YourInfoDaily</dc:creator>
-<description>Michigan&#x27;s Clixie AI closed a $1M seed round led by CitySide Ventures and Birmingham Angels to expand its AI interactive video platform.</description>
-<content:encoded><![CDATA[<p><strong>The Ann Arbor company counts Google and the University of Michigan among its customers past and present.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/654a2cbec22bc93b5f103f81_a94zbvr6_7t2hq1_7u8.png"/></figure>
-<p>Clixie AI, a Michigan software company that turns ordinary video into interactive lessons, has closed a $1 million seed round led by CitySide Ventures and its Birmingham Angels investment syndicate.</p>
-<p>The Ann Arbor company announced the financing on December 22. It said the money will support faster commercial growth, further development of its AI video, authoring and analytics tools, and new customer and partner relationships in the US and abroad.</p>
-<p>Clixie tackles a problem anyone who has sat through a workplace training video will recognize. Watching is passive, and the people who made the video rarely know whether anyone was paying attention. The company's platform lets users take an existing recording, or generate a new video with AI, and add quizzes, chapters and branching paths where a viewer's choices determine what comes next.</p>
-<p>None of it requires code. An AI agent can edit the interactive elements based on plain-language instructions, and the content stays editable after it is made. Analytics show how viewers engaged and whether they finished. The platform also supports AI-powered localization into multiple languages and connects with learning management systems.</p>
-<p>Those features point toward a specific set of buyers. Clixie is used for employee training, onboarding, compliance, workforce development, customer education and academic instruction. The company said its current and past customers include Google, the University of Michigan and BLOX Digital.</p>
-<p>Tim Moore, the company's cofounder and chief executive, thanked the investors for backing the team. “We're grateful for their confidence in our team and excited to build on that support,” he said.</p>
-<p>Doron York, chairman and CEO of CitySide Ventures and a cofounder of Birmingham Angels, emphasized the local connection, saying the firm was pleased to support a Michigan company.</p>
-<p>It is the second piece of good financial news for Clixie in as many months. In November, the company received a $50,000 scale grant from the Detroit Startup Fund, which was announced by the City of Detroit and the Detroit Economic Growth Corporation. That award supports its work in training, licensing, certification and continuing education.</p>
-<p>A $1 million seed is a modest round by the standards of AI companies in 2026, and Clixie did not disclose a valuation or share revenue figures. The size suggests a focused plan, built around selling a product that already exists to organizations that already spend money on training.</p>
-<p>The round is also a reminder that AI funding is not limited to the coasts. Clixie's lead investors, its grant and one of its marquee customers all come from the state where it was built.</p>
-<p>Source: PR Newswire — <a href="https://www.prnewswire.com/news-releases/clixie-ai-completes-1-million-seed-round-led-by-cityside-ventures-and-birmingham-angels-302972897.html">“Clixie AI Completes $1 Million Seed Round Led by CitySide Ventures and Birmingham Angels”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/654a2cbec22bc93b5f103f81_a94zbvr6_7t2hq1_7u8.png?w=1080"/>
+<description>German drone maker Quantum Systems confirmed a Series D extension at an $11B valuation, with reports putting the raise at $100M or more.</description>
+<content:encoded><![CDATA[<p><strong>The German drone maker&#x27;s price is up $3 billion since its summer raise.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/quantum-systems.jpg"/></figure>
+<p>Quantum Systems, the German drone maker that has become one of Europe's most valuable defense startups, has confirmed new funding at an $11 billion valuation.</p>
+<p>The money is an extension of the $1.2 billion Series D the company raised this past summer, when it was valued at $8 billion, Resilience Media reported on December 22. That puts the increase at $3 billion in a matter of months.</p>
+<p>How much is coming in is less clear. Quantum Systems said it has secured the first part of the funding and expects to close the rest in the coming months, but it declined to say how much equity or debt it is raising. Resilience Media reported a figure of at least $100 million. In November, German business newspaper Handelsblatt put the range at $100 million to $150 million.</p>
+<p>The investor list is also still coming together in public. Handelsblatt named London venture firm Hedosophia as a backer in November, and a later report from the paper said TCV might join. It is not known whether TCV's involvement would make the round bigger.</p>
+<p>Either would be joining a crowded table. Quantum Systems has raised nearly $2 billion in total from close to 40 investors. According to PitchBook data cited in the report, they include Balderton, Project A, HV, Notion, Bond, Peter Thiel and Fidelity, along with strategic investors such as Porsche, Airbus and Deutsche Telekom.</p>
+<p>The company, founded by Florian Seibel, did not begin in defense. Its early drones were made for civilian work such as monitoring farmland. After the war in Ukraine began, it reoriented toward military customers.</p>
+<p>That shift created an unusual side story. Some of the company's investors had terms that prevented it from building products resembling weapons, so it spun out a separate military business called Stark. Those restrictions changed this summer, and Stark, once a stablemate, is now a competitor.</p>
+<p>It is one of many. Germany's Helsing is valued at $18 billion, and Anduril, the American company that has set the pace for the sector, is valued at $60 billion. Hundreds of other European and international firms are after the same defense budgets.</p>
+<p>For Quantum Systems, the extension offers more capital without waiting for a full new round, and a higher price that reflects how quickly investor appetite for European defense has grown. The company has not said what it plans to do with the funds.</p>
+<p>The final size should become clear when the raise closes. Until then, the valuation is the number that stands out, along with how little time it took to get there.</p>
+<p>Source: Resilience Media — <a href="https://resiliencemedia.co/quantum-systems-confirms-more-funding-now-at-an-11b-valuation/">“Quantum Systems confirms more funding, now at an $11B valuation”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/quantum-systems.jpg?w=1080"/>
 </item>
 <item>
-<title>Mainrōse Raises $1.6 Million Seed From Unilever Ventures for Fragrance-First Body Care</title>
-<link>https://www.yourinfodaily.com/p/mainrose-raises-1-6-million-seed-unilever-ventures-body-care</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/mainrose-raises-1-6-million-seed-unilever-ventures-body-care</guid>
-<pubDate>Fri, 25 Dec 2026 12:53:18 -0500</pubDate>
+<title>AetherQuist Raises Nearly $15 Million Seed to Speed Up AI Chip Connections</title>
+<link>https://www.yourinfodaily.com/p/aetherquist-raises-15-million-seed-ai-interconnect-chips</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/aetherquist-raises-15-million-seed-ai-interconnect-chips</guid>
+<pubDate>Sat, 26 Dec 2026 11:13:01 -0500</pubDate>
 <dc:creator>YourInfoDaily</dc:creator>
-<description>Indian body care brand Mainrōse raised about $1.6M in seed funding from Unilever Ventures to expand its fragrance-led product range.</description>
-<content:encoded><![CDATA[<p><strong>The Indian brand&#x27;s first institutional round comes from the investment arm of a consumer giant.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/mainrse-raises-rs-15-crore-from-unilever-ventures.avif"/></figure>
-<p>Mainrōse, a young Indian body care brand that treats scent as the main event, has raised INR 15 crore, or about $1.6 million, in seed funding from Unilever Ventures.</p>
-<p>It is the first institutional money the brand has taken, Entrepreneur India reported on December 22. The valuation was not disclosed.</p>
-<p>Gia Bansal and Samraj Bhatia founded the company. Their premise is that fragrance tends to be an afterthought in everyday body care, something added to a lotion or wash once the formula is settled. Mainrōse starts from the other end. The founders say they want to put scent at the center of the products people use daily while keeping performance high and prices within reach.</p>
-<p>The brand currently sells through its own website, according to BestMediaInfo. That could change soon. Mainrōse plans to use the funding to develop more bath and body care products and build out its team, and it is weighing additional places to sell.</p>
-<p>Selling direct has advantages for a brand at this stage. It keeps a company close to its customers and shows quickly which scents bring people back. It also has limits, particularly for fragrance, a category where many shoppers want to smell something before they buy it. How Mainrōse handles that question as it looks at new channels will shape its next chapter.</p>
-<p>Its new investor should have some opinions on the subject. Unilever Ventures is the venture and growth capital arm of Unilever, and it has built a sizable collection of Indian beauty and personal care companies. The portfolio includes Plum, WishCare, Secret Alchemist, Inde Wild, Ras and Arata.</p>
-<p>Pawan Chaturvedi, partner and head of Asia at Unilever Ventures, said the firm sees room for innovation in India's body care market across “formats, textures and sensorial experiences.”</p>
-<p>That framing helps explain the appeal. A large part of the Indian beauty boom has been built on skincare for the face and on haircare. A brand that makes a daily shower or moisturizer feel like a small luxury, without charging luxury prices, is reaching for a different habit.</p>
-<p>The amount is small next to some of the other consumer deals announced in India this week. Hair health company Traya raised about $54 million from Verlinvest, and cookware maker Bergner India brought in roughly $27 million from A91 Partners. Mainrōse is at a much earlier point, and the company did not share sales figures with the announcement.</p>
-<p>What it does have is a clear idea and a backer that knows the aisle it wants to be in. The next step is proving that customers will choose their body care by scent first.</p>
-<p>Source: Entrepreneur India — <a href="https://india.entrepreneur.com/business-news/mainrose-raises-inr-15-crore-unilever-ventures-seed-funding">“Mainrōse Raises INR 15 Cr from Unilever Ventures in Seed Round”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/mainrse-raises-rs-15-crore-from-unilever-ventures.avif"/>
+<description>Shanghai&#x27;s AetherQuist raised nearly $15M in seed funding to build electrical and optical chiplets that move data faster between AI processors.</description>
+<content:encoded><![CDATA[<p><strong>The Shanghai startup&#x27;s team includes veterans of Intel, Marvell and Alibaba Cloud.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/aetherquist-raises-nearly-rmb-100m-seed-to-develop-ai-interconnects-1000x600.webp"/></figure>
+<p>AetherQuist, a Shanghai chip startup working on how AI processors talk to one another, has raised nearly RMB 100 million, or close to $15 million, in seed funding.</p>
+<p>Unity Ventures, one of the participating investors, announced the round on December 22, according to Unite.AI. Xindongneng Investment and Oriental Jiafu are among the other backers. The valuation was not disclosed.</p>
+<p>The company is going after a bottleneck that has become more important as AI systems have grown. Training and running large models takes clusters of processors working together, and those processors need to exchange enormous amounts of data. Computing power has been increasing faster than the bandwidth between chips, which leaves expensive GPUs sitting idle while they wait for data to arrive.</p>
+<p>AetherQuist's answer is to move the job of communication onto a separate piece of silicon. Its I/O die handles sending and receiving data, adapting between protocols and connecting to the outside world. It links to the main processor through UCIe, an industry standard for joining chiplets, or through similar interfaces.</p>
+<p>Splitting the work this way has a practical benefit. A chip designer can concentrate on the processor and pair it with a connectivity component that is developed on its own schedule.</p>
+<p>The company's electrical product supports link speeds of 112Gbps and 224Gbps, with stated bidirectional bandwidth of 900GB/s to 3.6TB/s. It is also working on an optical version, which uses arrays of tiny lasers known as VCSELs to carry data as light. That design relies on near-packaged optics, in which the optical components sit close to the chip. More ambitious ideas, including silicon photonics and wafer-level architectures, are still at the research stage.</p>
+<p>The team includes former employees of Intel, Marvell and Alibaba Cloud. The report did not name the founders.</p>
+<p>AetherQuist plans to spend the money on core product development, engineering validation and hiring, and on further versions of its optical technology. It will also fund joint validation with customers. The company says it is working with teams that build GPUs, CPUs and network switches, though it has not named any of them.</p>
+<p>Its job listings offer a hint about priorities. Open roles include a chiplet interconnect architect, leads for high-speed transmitters and receivers, and a product engineer focused on manufacturing yield and failures in the field. That last position suggests a company thinking about production as well as prototypes.</p>
+<p>There is a long way to go between a seed round and chips running inside a data center. Customer validation is the step that will tell AetherQuist whether its specifications hold up in real systems.</p>
+<p>Source: Unite.AI — <a href="https://www.unite.ai/aetherquist-raises-nearly-rmb-100m-seed-to-develop-ai-interconnects/">“AetherQuist Raises Nearly RMB 100M Seed to Develop AI Interconnects”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/aetherquist-raises-nearly-rmb-100m-seed-to-develop-ai-interconnects-1000x600.webp?w=1080"/>
 </item>
 <item>
-<title>SPICE Raises $10 Million Pre-Seed as Saudi Dining App Plans Jordan Launch</title>
-<link>https://www.yourinfodaily.com/p/spice-raises-10-million-pre-seed-saudi-dining-app-jordan</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/spice-raises-10-million-pre-seed-saudi-dining-app-jordan</guid>
-<pubDate>Fri, 25 Dec 2026 12:52:08 -0500</pubDate>
+<title>Traya Raises $54 Million From Verlinvest to Expand Its Hair Loss Clinics</title>
+<link>https://www.yourinfodaily.com/p/traya-raises-54-million-series-c-verlinvest-hair-loss-india</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/traya-raises-54-million-series-c-verlinvest-hair-loss-india</guid>
+<pubDate>Sat, 26 Dec 2026 11:12:50 -0500</pubDate>
 <dc:creator>YourInfoDaily</dc:creator>
-<description>Riyadh dining app SPICE raised a $10M pre-seed from Sukna Ventures, 500 Global and Palm Ventures ahead of a launch in Jordan.</description>
-<content:encoded><![CDATA[<p><strong>The Riyadh startup offers diners 20% cashback and pays restaurants for meals in advance.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/spice-featured.webp"/></figure>
-<p>SPICE, a Riyadh-based dining platform that processed its first transactions only this summer, has raised $10 million in pre-seed funding and is preparing to launch in Jordan.</p>
-<p>Sukna Ventures, 500 Global and Palm Ventures invested alongside a group of strategic angels, Wamda reported on December 22. The company did not disclose its valuation.</p>
-<p>SPICE was founded in 2025 by Zeid Husban, who serves as chief executive, along with Wadi Hawi and Yousef Sawalha. The team has done this before, with two earlier exits to Delivery Hero and Foodics.</p>
-<p>The app combines restaurant discovery, reservations and payment, with AI-powered recommendations and a dining concierge layered in. Its hook for consumers is simple: 20% cashback with no cap and no restrictions on the day or time.</p>
-<p>The offer to restaurants is more unusual. Through a program called Dining Capital, SPICE buys future dining credits in advance, which gives operators cash up front. The restaurant gets working capital and the platform gets a reason to steer diners through the door.</p>
-<p>The early numbers are strong for a product less than six months into commercial life. More than 26,000 diners have paid through the app since July, completing over 46,000 transactions worth more than SAR 17.1 million, or about $4.6 million. Monthly transactions grew almost ninefold between August and November. About 40% of paying diners use the service more than once a month.</p>
-<p>On the supply side, SPICE has signed more than 85 restaurant and coffee brands with over 160 locations in Riyadh, Jeddah and Khobar. Partners include Em Sherif, Berenjak, Entrecôte Café de Paris, Jon &amp; Vinny's and Burger Boutique.</p>
-<p>The new money will go toward senior hires, engineering and a larger restaurant network in Saudi Arabia and the wider region. SPICE also plans to deploy more Dining Capital, which requires cash by design. Jordan comes next, with further expansion planned through 2027.</p>
-<p>“Saudi Arabia is developing one of the world's most exciting dining markets,” Husban said.</p>
-<p>There is data to support the enthusiasm. Restaurants and cafés in the kingdom handled 64.9 million point-of-sale transactions worth SAR 1.97 billion in the week ending December 5 alone. The country also recorded 61.2 million domestic and inbound tourists in the first half of 2026.</p>
-<p>The challenge for SPICE will be the one every rewards platform faces, which is keeping diners once the cashback feels ordinary. Its repeat usage is an encouraging sign, and prepaid credits give it a tie to restaurants that a simple discount app would not have.</p>
-<p>Source: Wamda — <a href="https://www.wamda.com/2026/12/saudi-foodtech-spice-raises-10-million-jordan-expansion-sight">“Saudi foodtech SPICE raises $10 million with Jordan expansion in sight”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/spice-featured.webp?w=1080"/>
+<description>Mumbai hair health startup Traya raised $54M in Series C funding from Verlinvest to open more centers, boost R&amp;D and go international.</description>
+<content:encoded><![CDATA[<p><strong>About 70% of the Series C went to existing shareholders through a secondary sale.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/saloni-anand-altaf-saiyed-traya-768x432.webp"/></figure>
+<p>Traya, a Mumbai company that treats hair loss as a health condition and not a cosmetic one, has raised Rs 500 crore, or about $54 million, in Series C funding from Belgian consumer investor Verlinvest.</p>
+<p>Verlinvest is the only investor in the round, YourStory reported on December 22. The structure is worth noting. About 30% of the total is primary capital that goes into the company, while the remaining 70% was used to buy shares from existing holders. In practical terms, Traya has roughly Rs 150 crore, or about $16 million, in new money to spend.</p>
+<p>It has three uses in mind: opening more offline centers across India, strengthening research and development, and entering international markets. Traya operates 42 centers today and says it has served more than 2 million customers.</p>
+<p>Saloni Anand and Altaf Saiyed founded the company in 2019. Its approach begins with a diagnosis. Traya tries to identify what is causing a particular customer's hair loss, then builds a plan that draws on dermatology, nutrition and Ayurveda. Hair coaches help people stick with it, which matters for treatments that can take months to show results.</p>
+<p>Anand said customers want treatments that work, honesty about what to expect, and support through the process. The company is now applying the same model to gut health and skin care.</p>
+<p>Verlinvest sees an opening in a category that has long been served by home remedies and products picked off a shelf. Arjun Anand, the firm's managing director and head of Asia, called Traya “a formidable solution to hair loss that is creating a category of its own.”</p>
+<p>Growth has been fast. Indian business outlet IncBusiness reported that Traya's operating revenue rose about 73% to Rs 585 crore in the fiscal year that ended in March 2026.</p>
+<p>Neither company announced a valuation. Inc42 reported in October that the two sides were discussing a smaller deal of around Rs 300 crore, so the final transaction came in considerably larger than those early talks suggested.</p>
+<p>A round weighted toward secondary shares can be read in more than one way. It gives early investors a return without waiting for a public listing, and it lets a new shareholder build a meaningful position when the company does not need a large amount of cash. It also means Traya's expansion will be funded with a smaller sum than the headline suggests.</p>
+<p>The harder task may be the one overseas. Traya built its brand around the Indian consumer and a treatment plan that includes Ayurveda. It will soon find out how well that travels.</p>
+<p>Source: YourStory — <a href="https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest">“Hair health startup Traya raises Rs 500 Cr from Verlinvest”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/saloni-anand-altaf-saiyed-traya-768x432.webp?w=1080"/>
 </item>
 <item>
-<title>Metafin Raises $16 Million Series B Led by Lightrock to Finance Off-Grid Solar</title>
-<link>https://www.yourinfodaily.com/p/metafin-raises-16-million-series-b-lightrock-solar-financing</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/metafin-raises-16-million-series-b-lightrock-solar-financing</guid>
-<pubDate>Fri, 25 Dec 2026 12:50:29 -0500</pubDate>
+<title>Aleph Technologies Raises $2 Million to Scale Industrial AI for Plants and Airports</title>
+<link>https://www.yourinfodaily.com/p/aleph-technologies-raises-2-million-industrial-ai-singapore</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/aleph-technologies-raises-2-million-industrial-ai-singapore</guid>
+<pubDate>Sat, 26 Dec 2026 11:08:12 -0500</pubDate>
 <dc:creator>YourInfoDaily</dc:creator>
-<description>India&#x27;s Metafin raised a $16M Series B led by Lightrock to finance off-grid solar for rural households and small businesses.</description>
-<content:encoded><![CDATA[<p><strong>The Indian lender has funded 11,000 projects and says it has been profitable since 2024.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/sandeep-chopra-aditya-shah-metafin.webp"/></figure>
-<p>Metafin, an Indian company that lends rural households and small businesses the money to go solar, has raised Rs 150 crore, or about $16 million, in a Series B round led by global investor Lightrock.</p>
-<p>Existing investors also took part, YourStory reported, though they were not named. Neither was the company's valuation.</p>
-<p>Sandeep Chopra and Aditya Shah founded Metafin in 2018. The company finances off-grid solar systems meant to replace kerosene and diesel, which are still widely used in places where the electricity supply is unreliable. Each loan is secured against the solar system itself and comes with insurance and internet-connected monitoring.</p>
-<p>The model splits the work between a center and a network. Metafin handles underwriting, monitoring and collections centrally, while more than 800 installer partners deal with customers in their own communities. That arrangement lets the company reach remote areas without opening branches in all of them.</p>
-<p>The results so far are substantial. Metafin says it has financed 11,000 projects across 11 states and 7,000 villages, amounting to 134 megawatts. It describes that as the largest off-grid solar financing portfolio in India. The company also says it has been profitable since 2024, which is an uncommon claim for a lender focused on rural borrowers.</p>
-<p>Many of those borrowers are new to formal credit. “Four in ten of our customers are borrowing for the first time,” Chopra said, adding that most repay within three years.</p>
-<p>The economics help explain why. Power can account for as much as 70% of operating costs at a micro or small enterprise, according to the company, and switching to off-grid solar can lift net income by 30% to 40%. When a loan lowers a business's biggest expense, the savings can help cover the payments.</p>
-<p>There is an environmental case too. Metafin estimates that its projects have avoided the use of 20 million litres of diesel and 55,000 tonnes of carbon dioxide emissions.</p>
-<p>The new capital will go toward deeper coverage in the states where Metafin already works, expansion into new regions, and its team, technology, credit and service operations. The long-range target is to power one million solar users by 2030.</p>
-<p>Lightrock invested through Accelerate7, a strategy focused on the UN's goal of affordable, clean energy for everyone. Aayush Parwal, a principal at the firm, said Metafin has shown that lending to these customers can be done profitably and at scale.</p>
-<p>Getting from 11,000 projects to a million users in roughly four years will require a much bigger loan book. This round gives Metafin a base from which to build one.</p>
-<p>Source: YourStory — <a href="https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock">“Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/sandeep-chopra-aditya-shah-metafin.webp?w=1080"/>
+<description>Singapore&#x27;s Aleph Technologies raised $2M in pre-Series A funding from The Radical Fund and ADB Ventures to scale its industrial AI software.</description>
+<content:encoded><![CDATA[<p><strong>The Singapore startup says its software cut unplanned downtime by 35% at a chemical facility.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/aleph.png"/></figure>
+<p>Aleph Technologies, a Singapore startup that uses AI to help industrial plants and airports run more smoothly, has raised $2 million in pre-Series A funding.</p>
+<p>The investors are climate-focused venture firm The Radical Fund, the Asian Development Bank's venture arm ADB Ventures, NP Consulting and SinLas Consulting, DealStreetAsia reported on December 22. The company did not disclose its valuation.</p>
+<p>Chief executive Suwira Teo and chief technology officer Sushant Garud founded Aleph in 2023. Their company combines two technologies that are often sold separately. The first is a digital twin, a virtual model of a physical operation that behaves according to the laws of physics. The second is a set of AI agents that study the model, locate bottlenecks, work out what is causing them and recommend a fix.</p>
+<p>The software makes suggestions, and people make the calls. Teo stressed that point, describing a system that keeps “operators in control of every decision.” In settings where a wrong adjustment can damage equipment or put workers at risk, that is likely to be a condition of getting through the door.</p>
+<p>Aleph sells two products. Aleph Omega is built for process industries, where materials such as chemicals are made in continuous or batch operations. Aleph Aero handles planning and scheduling at transport hubs with a lot of equipment to coordinate, such as airports.</p>
+<p>The customer list is impressive for a company of its size. It includes drugmaker Pfizer, specialty chemicals company Evonik, AVR and Saudi utility developer ACWA Power.</p>
+<p>Aleph also has a result to point to. At a global chemical processing facility, the company says its software reduced unplanned downtime by 35%. The original goal was 10%. When a plant stops unexpectedly, production is lost and restarting can waste energy and materials, so a cut of that size can be worth a great deal.</p>
+<p>The energy angle helps explain the investors. The Radical Fund focuses on climate, and equipment that runs steadily tends to use fewer resources than equipment that keeps stopping and starting.</p>
+<p>The new capital will support commercial expansion across Asia, the Middle East and Europe, along with further growth of both products. It follows a $750,000 seed round led by Cocoon Capital that closed in January 2025. Aleph says it has now raised $2.75 million in funding and grants.</p>
+<p>That is a lean total for a business with customers on that level. Large industrial companies often start with a single site and take their time before expanding. Aleph's task from here is to turn strong early results at a few facilities into contracts that cover many more.</p>
+<p>Source: DealStreetAsia — <a href="https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684">“SG’s Aleph Technologies secures $2m to scale industrial AI platform”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/aleph.png?w=1080"/>
 </item>
 <item>
-<title>RunYoung Tech Raises About $45 Million Led by Ant Group for Brain-Computer Interfaces</title>
-<link>https://www.yourinfodaily.com/p/runyoung-tech-raises-45-million-ant-group-brain-computer-interface</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/runyoung-tech-raises-45-million-ant-group-brain-computer-interface</guid>
-<pubDate>Fri, 25 Dec 2026 12:38:40 -0500</pubDate>
+<title>OASYS NOW Raises About $3.2 Million to Unlock Hospital Data While Protecting Patients</title>
+<link>https://www.yourinfodaily.com/p/oasys-now-raises-3-2-million-seed-hospital-patient-data-privacy</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/oasys-now-raises-3-2-million-seed-hospital-patient-data-privacy</guid>
+<pubDate>Sat, 26 Dec 2026 11:07:23 -0500</pubDate>
 <dc:creator>YourInfoDaily</dc:creator>
-<description>China&#x27;s RunYoung Tech raised over RMB 300M, about $45M, with Ant Group leading its angel round to build an AI model of the brain.</description>
-<content:encoded><![CDATA[<p><strong>The Hangzhou startup is training a &#x27;brain world model&#x27; on data from thousands of mice.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imrunyoungages.jpg"/></figure>
-<p>RunYoung Tech, a Chinese brain-computer interface startup, has closed more than RMB 300 million, or roughly $45 million, in early-stage funding, with Ant Group leading its latest round.</p>
-<p>The total covers two rounds, according to a December 22 announcement from Hangzhou. Legend Capital incubated the company and led its seed round, joined by Junchuan Capital, Ginkgo Valley Capital, Zeran Capital and Ruibo Yuhao. Ant Group then led an angel round that included GF Ruichen, Meridian Capital, FG Venture, 37 Interactive Entertainment, Apon Medical and Jindayuan Hairui. Legend Capital invested again.</p>
-<p>The company was founded by Gong Wei, a professor at Zhejiang University's School of Brain Science and Brain Medicine who also holds a neurology professorship at the Second Affiliated Hospital of Zhejiang University.</p>
-<p>Most brain-computer interface companies concentrate on reading signals from the brain and translating them into commands. RunYoung describes a different goal. It is building what it calls a brain world model, a system based on the biological cause and effect behind how neurons produce behavior.</p>
-<p>Gong argues that working backward from signals alone is a losing game. “Fitting from the top down is like trying to solve an equation with nearly infinite variables,” he said in the announcement.</p>
-<p>To get at those causes, the company runs experiments. RunYoung says its research has covered thousands of mice, and that its tools can observe and manipulate thousands of neurons in a single field of view. Its models have been trained on several hundred terabytes of single-cell neuron data, along with tens of millions of behavioral segments. The team has also built a digital fruit fly that simulated innate behaviors.</p>
-<p>RunYoung plans to license its model, its data and its closed-loop control technology to partners in healthcare, scientific research and consumer products. A behavioral model is already available to researchers, and the company says access to brain-reading devices and model APIs will follow. Its deep-brain modulation technology is scheduled to enter clinical trials in 2027.</p>
-<p>The new funding will pay for neural data collection, model development and research into neuromodulation, including the work of moving it toward patients.</p>
-<p>The raise lands during a busy stretch for the field in China. Brain-computer interfaces were included in the country's 2026 Government Work Report, and the announcement cites data from Early Spot showing the sector raised more than RMB 7 billion in the first half of the year.</p>
-<p>RunYoung did not disclose its valuation, and its medical ambitions remain ahead of it. The 2027 trials will be the first real test of whether its approach carries over from the lab.</p>
-<p>Source: PR Newswire — <a href="https://www.prnewswire.com/news-releases/runyoung-tech-closes-over-rmb-300-million-in-early-stage-funding-led-by-ant-group-as-chinas-bci-sector-shifts-from-decoding-signals-to-understanding-the-brain-302973500.html">“RunYoung Tech Closes Over RMB 300 Million in Early-Stage Funding Led by Ant Group”</a></p>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/imrunyoungages.jpg?w=1080"/>
+<description>Dutch health data startup OASYS NOW raised about $3.2M in seed funding to help hospitals find clinical trial patients without exposing identities.</description>
+<content:encoded><![CDATA[<p><strong>The Dutch startup matches patients to clinical trials without identifiable records leaving the hospital.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/oasys_now_9d47ac8f82.webp"/></figure>
+<p>OASYS NOW, a Dutch health data company that helps hospitals search their own records without exposing who the patients are, has raised €3 million, or about $3.2 million, in seed funding.</p>
+<p>Royalis Investments and InnovationQuarter Capital led the round, EU-Startups reported. General Catalyst is also an investor, having joined after OASYS NOW won the Slush 100 startup competition in 2024. The rest of the group includes TenNine VC, Joanna Invests, AtVenture, Egas Holding, Rechtvaardig Kapitaal, Intermax Group founder Ludo Baauw, Carmen van Vilsteren and Stephen McLean Jr.</p>
+<p>The company was founded in Delft in 2021 by chief executive Nima Salami and chief technology officer Sara Okhuijsen. It is working on a problem with real consequences. The article cites a figure that 85% of clinical trials are delayed or canceled, largely because finding eligible patients is slow manual work. Salami said patients miss out on trials “because hardly anyone can search their records.”</p>
+<p>A tool called ELaiGIBLE handles that search. It reads a study's protocol, scans patient data and returns candidates, with a trail showing how it reached each result.</p>
+<p>Privacy is the other half of the pitch. A product called Privacy Mirror replaces identifying details inside the hospital, so directly identifiable data never leaves the building. It works with records as they exist, including PDFs, scans and free-form notes, which spares hospitals the chore of converting everything to a common format first.</p>
+<p>Okhuijsen put the reasoning in terms of security, noting that every extra system holding identifiable patient data gives attackers one more target.</p>
+<p>Other products let researchers look for groups of patients across sites and countries, collect health information directly from patients who have given consent, and collaborate across borders without moving raw data. The company holds ISO 27001 certification along with NEN 7510, the Dutch standard for information security in healthcare.</p>
+<p>OASYS NOW has five paying customers. Its technology is also being used in an international study, through a research organization, that involved interviews with more than 70 hospitals in 12 countries.</p>
+<p>The funding will be used to grow the team as demand from hospitals and research groups increases. Over the next five years, the company hopes to reach 100 million patient lives.</p>
+<p>Regulation may help. The European Health Data Space, which sets rules for how health data can be used across the EU, applies from March 2029. Hospitals will need ways to make their data useful for research while keeping patients protected, and OASYS NOW is betting they will want to do both without sending sensitive records anywhere.</p>
+<p>Source: EU-Startups — <a href="https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/">“Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities”</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/oasys_now_9d47ac8f82.webp?w=1080"/>
+</item>
+<item>
+<title>Nobody Shows Their Face in Glass Beams. More Than 14 Million Views Later, You Can See Why It Works</title>
+<link>https://www.yourinfodaily.com/p/nobody-shows-their-face-in-glass-beams-more-than-14-million-views-later-you-can-see-why-it-works</link>
+<guid isPermaLink="true">https://www.yourinfodaily.com/p/nobody-shows-their-face-in-glass-beams-more-than-14-million-views-later-you-can-see-why-it-works</guid>
+<pubDate>Fri, 25 Dec 2026 11:22:22 -0500</pubDate>
+<dc:creator>YourInfoDaily</dc:creator>
+<description>Melbourne’s masked trio Glass Beams, led by Rajan Silva, blends Indian music and psychedelic funk. Watch the Mahal EP performed live.</description>
+<content:encoded><![CDATA[<p><strong>Behind the jeweled masks is Melbourne&#x27;s Rajan Silva and a childhood memory of a George Harrison tribute.</strong></p>
+<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/827998a0-2514-11ef-b991-0ee6b8365494-1-972x597.jpg"/></figure>
+<p>You may not know their faces, but there is a good chance you have seen the masks. Three musicians, faces hidden behind jewels, playing a groove that you feel in your shoulders before you notice you are nodding. That is <a href="https://www.instagram.com/glass_beams/">Glass Beams</a>.</p>
+<p>The numbers are a little wild for a band this mysterious. Their <a href="https://www.youtube.com/watch?v=nMuTgStG8w0">“Mahal” live video</a> has passed 14.8 million views. The <a href="https://www.youtube.com/watch?v=hGQu4_fan8Q">full EP performance</a> is over 12 million. People are not clicking away.</p>
+<p>Glass Beams started in Melbourne, Australia in 2020 as the project of one person, Rajan Silva. His father came to Melbourne from India in the 1970s, and <a href="https://www.nme.com/news/music/glass-beams-mahal-song-ep-ninja-tune-3590398">NME</a> reports that his father's taste in music shaped him early. One memory stuck with him. <a href="https://first-avenue.com/performer/glass-beams/">First Avenue</a> in Minneapolis, which had the band in 2025, points to watching Concert for George, the 2002 tribute to George Harrison at the Royal Albert Hall, where Indian classical music and rock and roll shared one stage.</p>
+<p>You can draw a line from that night to everything Glass Beams does. When Silva was looking for new energy as a writer, he went digging for music from his father's hometown and the area around it, as he shared with <a href="https://liveforlivemusic.com/news/glass-beams-mahal/">Live for Live Music</a>. Then he mixed what he found with psychedelic funk and homemade electronics.</p>
+<p>He is also doing more than you might guess from the stage. Silva is mainly a drummer, and he records, produces and mixes the music himself, according to the band's <a href="https://en.wikipedia.org/wiki/Glass_Beams">Wikipedia page</a>. Live, it becomes a trio.</p>
+<p>The debut EP, Mirage, came out in 2021. Mahal followed in March 2024 on Ninja Tune, and that is the one that took off. Their first tours of Europe and North America sold out, and they have since played Glastonbury. They have also taken the music back to where it began, with <a href="https://rollingstoneindia.com/glass-beams-india-tour-dates-tickets-cities/amp">Rolling Stone India</a> reporting a return run of shows in Gurugram, Mumbai and Bengaluru.</p>
+<p>There is something beautiful about that. A father leaves India for Australia, his son grows up on the music he loved, and decades later the son takes his own version of it back.</p>
+<p>It also says something about attention. We are told nobody can focus for more than eight seconds. Glass Beams put a whole EP into one live performance, and it has been played more than 12 million times.</p>
+<p>If you are new here, start with the full Mahal performance below, preferably with good headphones. Then follow them at @glass_beams.</p>
+<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/hGQu4_fan8Q"></iframe>
+<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/nMuTgStG8w0"></iframe>]]></content:encoded>
+<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/827998a0-2514-11ef-b991-0ee6b8365494-1-972x597.jpg?w=1080"/>
 </item>
 <item>
 <title>South Haven, Michigan Rapper $PROFIT Takes On a Broken System With New Single</title>
@@ -327,25 +348,6 @@
 <p>Official release: https://orcd.co/odieleigh_cornerstore</p>
 <iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/xWcwRAlW32w"></iframe>]]></content:encoded>
 <media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/odieleigh-press-1620x1080-1.jpg?w=1080"/>
-</item>
-<item>
-<title>Natanya Expands Her ATTITUDE ERA! With “FANTASISE” Music Video</title>
-<link>https://www.yourinfodaily.com/p/natanya-expands-her-attitude-era-with-fantasise-music-video</link>
-<guid isPermaLink="true">https://www.yourinfodaily.com/p/natanya-expands-her-attitude-era-with-fantasise-music-video</guid>
-<pubDate>Thu, 24 Dec 2026 11:55:35 -0500</pubDate>
-<dc:creator>YourInfoDaily</dc:creator>
-<description>Natanya releases FANTASISE music video from ATTITUDE ERA! and prepares for her More Attitude Tour in 2027.</description>
-<content:encoded><![CDATA[<p><strong>The London singer, songwriter and producer brings a collaborative visual to her latest project as she prepares for a 2027 tour.</strong></p>
-<figure><img src="https://cdn1.artcltn.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/06xvqz1a-i-pus-d.webp"/></figure>
-<p>London singer-songwriter Natanya has added another chapter to her ATTITUDE ERA! campaign with the official video for “FANTASISE,” released November 26. The visual arrives as the artist moves from releasing her fourth project and performing on her first headline tour to preparing for another run of concerts in 2027.</p>
-<p>The video credits reflect a collaborative approach to translating her music into images. According to the <a href="https://www.youtube.com/watch?v=B6BbTfGy_rc">official YouTube upload</a>, Natanya developed the creative concept alongside Tally Francis, who directed the clip and served as her creative director. Molly Carson produced the video and Robeathy Corea choreographed it, with dancers Jeanille Gibs and Nicole Hastings among the credited performers. The production's detailed credits also recognize the contributions of cinematographer Michael Richard Johnson and editor Martin Neveu.</p>
-<p>That division of responsibilities offers a window into the way Natanya approaches the visual side of her project. The singer is not only a performer: she executive produced ATTITUDE ERA!, with Oscar Scheller working alongside her on production, according to her tour promoter <a href="https://apeconcerts.com/events/natanya-270617/">Another Planet Entertainment</a>.</p>
-<p>The promoter describes the September 10 release as a 12-track collection, following earlier projects Sorrow at Sunrise and the two acts of Feline’s Return. Those releases charted an evolution from personal songwriting toward a more expansive pop sound. Natanya began studying classical piano as a child and later trained at London's Julian Joseph Jazz Academy, experiences that provide context for the mixture of musical styles found throughout her catalog.</p>
-<p>In an October conversation with <a href="https://www.interviewmagazine.com/music/natanya-attitude-era">Interview Magazine</a>, Natanya discussed the influences shaping her approach to pop performance, from Janet Jackson to the theatrical world of women's wrestling. She also spoke ahead of her headline tour, a significant step following appearances alongside acts including PinkPantheress, Ravyn Lenae and FLO.</p>
-<p>The next phase of her live career includes a June 17, 2027, show at The Independent in San Francisco. Another Planet Entertainment lists the date as part of her More Attitude Tour and marked it sold out at the time of this report. The promoter also notes that she performed at Camp Flog Gnaw Carnival.</p>
-<p>For audiences who have followed Natanya since “Sofa Joy” or discovered her through ATTITUDE ERA!, “FANTASISE” provides another entry point into a project shaped as much by its creative partnerships as by its author's songwriting. The release continues a series of videos from the project, including “CANDYLAND!” and “SHOW ME RIGHT!”</p>
-<iframe class="nb-video" src="https://www.youtube-nocookie.com/embed/B6BbTfGy_rc"></iframe>]]></content:encoded>
-<media:thumbnail url="https://www.yourinfodaily.com/storage/12053/a170e956-82a9-42d1-bd06-4c10b1365dd3/06xvqz1a-i-pus-d.webp?w=1080"/>
 </item>
 <item>
 <title>Alaska Atmos Points Sale: Buy Now or Wait?</title>
